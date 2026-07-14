@@ -1,0 +1,88 @@
+Understanding this file is NOT necessary for running EDGE-pro. In this file, we picture variables, as defined in the code, for finding the counts/rpkm of non-overlapping, overlapping, and contained genes. This is important for maintenance of the code and further development of the algorithms.
+
+In each case below, we aim at finding the total count on the Gene j (count is the number of reads that map to each base of the gene). To determine the count of reads mapping to Gene j, we need to consider whether it overlaps with genes j-1 and j+1. We assume that we have already taken care of the overlap with Gene j-1 in the previous iteration (i.e., we previously attempted to find the count of Gene j-1), so we already have count valus for the overlapping part with the Gene j-1. 
+
+
+Non-overlapping genes
+---------------------
+
+                 Gene j
+          |-------------------------|
+          $arr1[0]                   $arr1[1]=$arr1[8]
+
+   Gene j-1                                       Gene j+1
+|-------------|                               |------------------|
+                                              $arr2[0]            $arr2[1]
+
+                 $arr1[7]
+          |---|--|------------------|
+           op  up         n
+                                   
+*op = overlapPrevious (from start coordinte of Gene j to end coordinate of the previous gene Gene j-1) =count that "belongs" to Gene j from the overlapping part with the Gene j-1 (it was calculated in the previous iteration. For the algorithm, see the publication, or the code). If there is no overlap, then op=0.
+*up = utrPrevious ($utr number of coordinates starting at the end coordinate of Gene j-1; $utr is defined in code) =count that "belongs" to Gene j from the utr part of the Gene j-1 (it was calculated in the previous iteration. For the algorithm, see the publication or the code). If there is no overlap, then up=0.
+*n = nonOverlap (all bases after the end of utr, or all bases if there is no overlap with Gene j-1) =count in the non-overlapping part (it is calculated in this iteration).
+
+*Count of Gene j = op+up+n
+*For next iteration, set op=up=0 since there is no overlap with Gene j+1.
+
+
+Contained genes
+---------------
+Gene j+1 is contained in Gene j.
+
+     Gane j-1
+|----------------|                                                                 
+                          Gene j
+         |----------------------------------------------------|                    
+         $arr1[0]                                             $arr1[1]
+                                      Gene j+1
+                                |------------------|                               
+                                $arr2[0]           $arr2[1]
+
+
+         |-------|--|---|---|--|-------------------|--|---|---|
+            op    up n1^  w1 u1       o             u2  w2 n2^
+
+op = overlapPrevious (same as in non-overlapping case above)
+up = utrPrevious (same as in non-overlapping case above)
+n1 = nonOverlap1 = n1^+w1 (from the end of utr to begining of u1)
+w1 = window1 ($window number of bases before the start of utr)
+u1 = utr1 ($utr number of bases before the start of contained Gene j+1) 
+o = overlap
+u2 = utr2 ($utr bases after the end of contained Gene j+1)
+w2 = window2 ($window number of bases after the end of utr)
+n2 = nonOverlap2 =n2^+w2 (remaining part of Gene j after utr u2)
+
+*Count of Gene j = op+up+n1+ratio1*u1+oe+ratio1*u2+n2, where ratio1 is calculated as the average count per base in window1 and window2 (see publication or code for more details), and oe is the expected coverage in the overlapping part if contained gene is not expressed (see publication or code for more details).
+*Count of Gene j+1 = o-oe.
+*For next iteration, set op=up=0.
+
+
+
+Overlapping genes
+-----------------
+
+                           Gene j
+           |-----------------------------------------------|
+
+        Gene j-1                                         Gene j+1
+      |-------------|                             |--------------------------|
+
+
+           |--------|--|-------------------|---|--|--------|--|---|
+              op     up         n^          w1  u1   o      u2  w2
+
+op = overlapPrevious
+up = utrPrevious
+n = nonOverlap = n^+w1 (from the end of up to beginning of u1  
+w1 = window1
+u1 = utr1 ($utr bases before start of Gene j+1)
+o = overlap (bases fomr start of Gene j+1 to end of Gene j)
+u2 = utr2 (part of Gene j+1 containing $utr bases after the end of Gene j)
+w2 = window2 (part of Gene j+1 containing $window bases after the end of utr)
+
+*count of Gene j = op+up+n+ratio1*u1+ratio1*o, where ratio1 is found as the ratio window1/(window1+window2) (see publication or code for mroe details)
+*For next iteration, set: 
+ op=ratio2*o and
+ up=ratio2*u2,
+where ratio2 is found as ratio window2/(window1+window1)  (see publication for more details).

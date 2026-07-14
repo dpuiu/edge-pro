@@ -1,0 +1,21 @@
+Version v1.3
+------------
+4. Fixed the count problem.
+3. Updated Bowtie2 to version 2.1.0
+2. Updated help in edge.pl
+1. Updated manual
+	
+Version v1.2
+------------
+Fixed bugs:
+1. Fixed a bug that was yielding division by 0 in the coverage function for contained genes.
+2. Updated bug in edgeToDeseq.perl
+Updated MANUAL
+	
+Version v1.1
+------------
+Added features:
+1. For counting multi-mapped reads, added the option to randomly select one location where read mapped and give it a full count instead of using the default algorithm to give partial count for each location where the read maps.
+	
+Fixed bugs:
+1. Fixed a bug that was giving negative number of reads and/or negative RPKM value.

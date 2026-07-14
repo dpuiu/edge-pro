@@ -1,0 +1,1626 @@
+Campylobacter jejuni subsp. jejuni NCTC 11168 chromosome, complete genome - 1..1641481
+1623 proteins
+Location	Strand	Length	PID	Gene	Synonym	Code	COG	Product
+1..1323	+	440	218561694	dnaA	Cj0001	-	COG0593L	chromosomal replication initiation protein
+1483..2550	+	355	218561695	dnaN	Cj0002	-	COG0592L	DNA polymerase III subunit beta
+2579..4888	+	769	218561696	gyrB	Cj0003	-	COG0187L	DNA gyrase subunit B
+4916..5257	-	113	218561697	-	Cj0004c	-	-	monohaem cytochrome C
+5260..6498	-	412	218561698	-	Cj0005c	-	COG2041R	molydopterin containing oxidoreductase
+6703..8010	+	435	218561699	-	Cj0006	-	COG2056R	putative Na+/H+ antiporter family protein
+8144..12634	+	1496	218561700	gltB	Cj0007	-	COG0069E	glutamate synthase large subunit
+12644..14395	+	583	218561701	-	Cj0008	-	COG1479S	hypothetical protein
+14398..15843	+	481	218561702	gltD	Cj0009	-	COG0493ER	glutamate synthase subunit beta
+15844..16419	-	191	218561703	rnhB	Cj0010c	-	COG0164L	ribonuclease HII
+16452..16691	-	79	218561704	-	Cj0011c	-	COG1555L	putative non-specific DNA binding protein
+16756..17403	-	215	218561705	rrc	Cj0012c	-	COG1592C	non-haem iron protein
+17563..19239	+	558	218561706	ilvD	Cj0013	-	COG0129EG	dihydroxy-acid dehydratase
+19251..19775	-	174	218561707	-	Cj0014c	-	COG3477S	putative integral membrane protein
+19867..21093	-	408	218561708	-	Cj0015c	-	COG4940U	hypothetical protein
+21159..21833	+	224	218561709	-	Cj0016	-	COG0603R	putative transcriptional regulatory protein
+21854..23380	-	508	218561710	dsbI	Cj0017c	-	COG1495O	disulphide bond formation protein
+23392..23559	-	55	218561711	dba	Cj0018c	-	-	disulphide bond formation protein
+23665..25443	-	592	218561712	-	Cj0019c	-	COG0840NT	putative MCP-domain signal transduction protein
+25433..26347	-	304	218561713	-	Cj0020c	-	COG1858P	cytochrome C551 peroxidase
+26411..27289	-	292	218561714	-	Cj0021c	-	COG0179Q	putative fumarylacetoacetate (FAA) hydrolase family protein
+27402..28304	-	300	218561715	-	Cj0022c	-	COG0564J	putative ribosomal pseudouridine synthase
+28382..29710	+	442	218561716	purB	Cj0023	-	COG0015F	adenylosuccinate lyase
+29726..32095	+	789	218561717	nrdA	Cj0024	-	COG0209F	ribonucleotide-diphosphate reductase subunit alpha
+32134..33519	-	461	218561718	-	Cj0025c	-	COG1823R	putative sodium:dicarboxylate family transmembrane symporter
+33639..34262	-	207	218561719	thyX	Cj0026c	-	COG1351F	FAD-dependent thymidylate synthase
+34382..36013	+	543	218561720	pyrG	Cj0027	-	COG0504F	CTP synthetase
+36000..37571	+	523	218561721	recJ	Cj0028	-	COG0608L	putative single-stranded-DNA-specific exonuclease
+37667..38662	+	331	218561722	ansA	Cj0029	-	COG0252EJ	cytoplasmic L-asparaginase
+44966..46363	+	465	218561723	-	Cj0030	-	-	hypothetical protein
+46424..50156	+	1243	218561724	-	Cj0031	-	COG1002V	putative type IIS restriction/modification enzyme
+50156..51937	+	593	218561725	-	Cj0033	-	-	putative integral membrane protein
+51967..52668	-	233	218561726	-	Cj0034c	-	COG2859S	putative periplasmic protein
+52665..53867	-	400	218561727	-	Cj0035c	-	COG2814G	putative efflux protein
+53970..55319	+	449	218561728	-	Cj0036	-	COG4487S	hypothetical protein
+55343..56386	-	347	218561729	-	Cj0037c	-	COG3258C	putative cytochrome C
+56564..57211	-	215	218561730	-	Cj0038c	-	-	putative poly(A) polymerase family protein
+57211..59019	-	602	218561731	typA	Cj0039c	-	COG1217T	GTP-binding protein TypA
+59154..59477	+	107	218561732	-	Cj0040	-	-	hypothetical protein
+59493..61289	+	598	218561733	fliK	Cj0041	-	-	putative flagellar hook-length control protein
+61343..62227	+	294	218561734	flgD	Cj0042	-	COG1843N	flagellar basal body rod modification protein
+62231..63868	+	545	218561735	flgE	Cj0043	-	COG1749N	flagellar hook protein
+63872..65743	-	623	218561736	-	Cj0044c	-	-	hypothetical protein
+65744..66466	-	240	218561737	-	Cj0045c	-	COG2703P	putative iron-binding protein
+68532..69548	-	338	218561738	mnmA	Cj0053c	-	COG0482J	tRNA-specific 2-thiouridylase MnmA
+69548..70153	-	201	218561739	-	Cj0054c	-	COG1611R	putative lysine decarboxylase family protein
+70274..71098	-	274	218561740	-	Cj0055c	-	-	hypothetical protein
+71155..71571	-	138	218561741	-	Cj0056c	-	-	hypothetical protein
+72005..72859	+	284	218561742	-	Cj0057	-	-	putative periplasmic protein
+72844..73443	+	199	218561743	-	Cj0058	-	COG3271R	putative peptidase C39 family protein
+73492..74334	-	280	218561744	fliY	Cj0059c	-	COG1776NT	flagellar motor switch protein FliY
+74331..75410	-	359	218561745	fliM	Cj0060c	-	COG1868N	flagellar motor switch protein FliM
+75410..76126	-	238	218561746	fliA	Cj0061c	-	COG1191K	flagellar biosynthesis sigma factor
+76083..76439	-	118	218561747	-	Cj0062c	-	-	putative integral membrane protein
+76458..77324	-	288	218561748	-	Cj0063c	-	COG0455D	putative ATP-binding protein
+77317..78771	-	484	218561749	flhF	Cj0064c	-	COG1419N	flagellar biosynthesis regulator FlhF
+78781..79254	-	157	218561750	folK	Cj0065c	-	COG0801H	putative 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase
+79257..79736	-	159	218561751	aroQ	Cj0066c	-	COG0757E	3-dehydroquinate dehydratase
+79827..81056	+	409	218561752	-	Cj0067	-	COG0402FR	chlorohydrolase
+81044..81940	+	298	218561753	pspA	Cj0068	-	COG0616OU	protease
+82019..83050	+	343	218561754	-	Cj0069	-	COG0189HJ	hypothetical protein
+83047..83205	-	52	218561755	-	Cj0070c	-	-	hypothetical protein
+84087..84743	-	218	218561756	-	Cj0073c	-	COG1556S	hypothetical protein
+84736..86175	-	479	218561757	-	Cj0074c	-	COG1139C	putative iron-sulfur protein
+86172..86912	-	246	218561758	-	Cj0075c	-	COG0247C	putative oxidoreductase iron-sulfur subunit
+87036..88718	-	560	218561759	lctP	Cj0076c	-	COG1620C	L-lactate permease
+88890..89459	-	189	218561760	cdtC	Cj0077c	-	-	cytolethal distending toxin C
+89470..90267	-	265	218561761	cdtB	Cj0078c	-	-	cytolethal distending toxin B
+90264..91070	-	268	218561762	cdtA	Cj0079c	-	-	cytolethal distending toxin A
+91147..91416	+	89	218561763	-	Cj0080	-	-	hypothetical protein
+91417..92979	+	520	218561764	cydA	Cj0081	-	COG1271C	cytochrome bd oxidase subunit I
+92979..94103	+	374	218561765	cydB	Cj0082	-	COG1294C	cytochrome bd oxidase subunit II
+94297..94992	-	231	218561766	-	Cj0085c	-	COG1794M	putative amino acid recemase
+95108..95803	-	231	218561767	ung	Cj0086c	-	COG0692L	uracil-DNA glycosylase
+96074..97480	+	468	218561768	aspA	Cj0087	-	COG1027E	aspartate ammonia-lyase
+97496..98833	+	445	218561769	dcuA	Cj0088	-	COG2704R	anaerobic C4-dicarboxylate transporter
+98941..100302	+	453	218561770	-	Cj0089	-	COG3014S	putative lipoprotein
+100312..100680	+	122	218561771	-	Cj0090	-	COG5633R	putative lipoprotein
+100704..101327	+	207	218561772	-	Cj0091	-	COG3417R	putative lipoprotein
+101410..102747	+	445	218561773	-	Cj0092	-	-	putative periplasmic protein
+102757..103959	+	400	218561774	-	Cj0093	-	COG1462M	putative periplasmic protein
+104118..104426	+	102	218561775	rplU	Cj0094	-	COG0261J	50S ribosomal protein L21
+104437..104691	+	84	218561776	rpmA	Cj0095	-	COG0211J	50S ribosomal protein L27
+104798..105850	+	350	218561777	obgE	Cj0096	-	COG0536R	GTPase ObgE
+105955..106710	+	251	218561778	proB	Cj0097	-	COG0263E	gamma-glutamyl kinase
+106784..107701	+	305	218561779	fmt	Cj0098	-	COG0223J	methionyl-tRNA formyltransferase
+107664..108317	+	217	218561780	birA	Cj0099	-	COG0340H	biotin--protein ligase
+108314..109099	+	261	218561781	-	Cj0100	-	COG1192D	parA family protein
+109105..109941	+	278	218561782	-	Cj0101	-	COG1475K	parB family protein
+110002..110427	+	141	218561783	atpF'	Cj0102	-	COG0711C	F0F1 ATP synthase subunit B'
+110438..110950	+	170	218561784	atpF	Cj0103	-	COG0711C	F0F1 ATP synthase subunit B
+110953..111474	+	173	218561785	atpH	Cj0104	-	COG0712C	F0F1 ATP synthase subunit delta
+111488..112993	+	501	218561786	atpA	Cj0105	-	COG0056C	F0F1 ATP synthase subunit alpha
+113002..113886	+	294	218561787	atpG	Cj0106	-	COG0224C	F0F1 ATP synthase subunit gamma
+113912..115309	+	465	218561788	atpD	Cj0107	-	COG0055C	F0F1 ATP synthase subunit beta
+115313..115702	+	129	218561789	atpC	Cj0108	-	COG0355C	F0F1 ATP synthase subunit epsilon
+115702..116256	+	184	218561790	exbB3	Cj0109	-	COG0811U	putative MotA/TolQ/ExbB proton channel family protein
+116265..116654	+	129	218561791	exbD3	Cj0110	-	COG0848U	putative exbD/tolR family transport protein
+116657..117436	+	259	218561792	-	Cj0111	-	-	putative periplasmic protein
+117446..118654	+	402	218561793	tolB	Cj0112	-	COG0823U	translocation protein TolB
+118731..119228	+	165	218561794	pal	Cj0113	-	COG2885M	peptidoglycan associated lipoprotein
+119232..120179	+	315	218561795	-	Cj0114	-	COG1729S	putative periplasmic protein
+120194..120763	+	189	218561796	slyD	Cj0115	-	COG1047O	FKBP-type peptidyl-prolyl cis-trans isomerase
+120763..121683	+	306	218561797	fabD	Cj0116	-	COG0331I	malonyl CoA-acyl carrier protein transacylase
+121680..122369	+	229	218561798	pfs	Cj0117	-	COG0775F	5'-methylthioadenosine/S-adenosylhomocysteine nucleosidase
+122366..123121	+	251	218561799	-	Cj0118	-	COG0037D	hypothetical protein
+123126..123647	+	173	218561800	-	Cj0119	-	COG1335Q	putative hydrolase
+123647..124261	+	204	218561801	-	Cj0120	-	-	putative recombination protein RecO
+124258..124665	+	135	218561802	-	Cj0121	-	COG0319R	putative metalloprotease
+124789..125478	+	229	218561803	-	Cj0122	-	-	hypothetical protein
+125503..126429	-	308	218561804	-	Cj0123c	-	COG0042J	putative tRNA-dihydrouridine synthase
+126426..127412	-	328	218561805	-	Cj0124c	-	-	hypothetical protein
+127402..127764	-	120	218561806	-	Cj0125c	-	COG1734T	hypothetical protein
+127776..128237	-	153	218561807	-	Cj0126c	-	COG1576S	hypothetical protein
+128227..129069	-	280	218561808	accD	Cj0127c	-	COG0777I	acetyl-CoA carboxylase subunit beta
+129078..129800	-	240	218561809	-	Cj0128c	-	COG0483G	putative inositol monophosphatase family protein
+129800..132019	-	739	218561810	-	Cj0129c	-	COG4775M	outer membrane protein
+132096..132923	+	275	218561811	tyrA	Cj0130	-	COG0287E	prephenate dehydrogenase
+133003..134376	+	457	218561812	-	Cj0131	-	COG0739M	putative peptidase M23 family protein
+134376..135260	+	294	218561813	lpxC	Cj0132	-	COG0774M	UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase
+135299..135700	+	133	218561814	-	Cj0133	-	COG1214O	putative glycoprotease family protein
+135709..136587	+	292	218561815	thrB	Cj0134	-	COG0083E	homoserine kinase
+136612..136869	+	85	218561816	-	Cj0135	-	COG2740K	hypothetical protein
+136856..139471	+	871	218561817	infB	Cj0136	-	COG0532J	translation initiation factor IF-2
+139468..139830	+	120	218561818	rbfA	Cj0137	-	COG0858J	ribosome-binding factor A
+139820..140242	+	140	218561819	-	Cj0138	-	COG0779S	hypothetical protein
+140289..142640	+	783	218561820	-	Cj0139	-	COG1401V	putative endonuclease
+142633..143964	+	443	218561821	-	Cj0140	-	COG4268V	hypothetical protein
+143953..144756	-	267	218561822	-	Cj0141c	-	COG1108P	putative ABC transporter integral membrane protein
+144749..145603	-	284	218561823	-	Cj0142c	-	COG1121P	putative ABC transporter ATP-binding protein
+145616..146506	-	296	218561824	-	Cj0143c	-	COG0803P	putative periplasmic solute binding protein
+146705..148684	+	659	218561825	-	Cj0144	-	COG0840NT	putative methyl-accepting chemotaxis signal transduction protein
+148819..150600	+	593	218561826	-	Cj0145	-	COG3211R	putative TAT (Twin-Arginine Translocation) pathway signal sequence domain protein
+150638..151576	-	312	218561827	trxB	Cj0146c	-	COG0492O	thioredoxin reductase
+151710..152024	-	104	218561828	trxA	Cj0147c	-	COG3118O	thioredoxin
+152081..152419	-	112	218561829	-	Cj0148c	-	COG0792L	hypothetical protein
+152419..153666	-	415	218561830	hom	Cj0149c	-	COG0460E	homoserine dehydrogenase
+153670..154872	-	400	218561831	-	Cj0150c	-	COG0436E	aspartate aminotransferase
+154884..155690	-	268	218561832	-	Cj0151c	-	-	putative periplasmic protein
+155684..156622	-	312	218561833	-	Cj0152c	-	-	hypothetical protein
+156615..157298	-	227	218561834	-	Cj0153c	-	COG0566J	putative rRNA methylase
+157312..158136	-	274	218561835	-	Cj0154c	-	COG0313R	putative tetrapyrrole methylase family protein
+158139..158339	-	66	218561836	rpmE	Cj0155c	-	COG0254J	50S ribosomal protein L31
+158418..159074	-	218	218561837	-	Cj0156c	-	COG1385S	16S ribosomal RNA methyltransferase RsmE
+159076..159483	-	135	218561838	-	Cj0157c	-	-	putative integral membrane protein
+159483..159908	-	141	218561839	-	Cj0158c	-	COG2863C	putative heme-binding lipoprotein
+159908..160489	-	193	218561840	-	Cj0159c	-	COG0720H	putative 6-pyruvoyl tetrahydropterin synthase
+160486..161229	-	247	218561841	-	Cj0160c	-	COG0602O	putative radical SAM domain protein
+161232..162194	-	320	218561842	moaA	Cj0161c	-	COG2896H	molybdenum cofactor biosynthesis protein A
+162207..162722	-	171	218561843	-	Cj0162c	-	-	putative periplasmic protein
+162719..163216	-	165	218561844	-	Cj0163c	-	-	hypothetical protein
+163207..164091	-	294	218561845	ubiA	Cj0164c	-	COG0382H	prenyltransferase
+164162..165031	+	289	218561846	miaA	Cj0166	-	COG0324J	tRNA delta(2)-isopentenylpyrophosphate transferase
+165017..165580	-	187	218561847	-	Cj0167c	-	COG1971S	putative integral membrane protein
+165938..166105	-	55	218561848	-	Cj0168c	-	-	putative periplasmic protein
+166373..167035	+	220	218561849	sodB	Cj0169	-	COG0605P	superoxide dismutase
+167050..167794	+	247	218561850	-	Cj0170	-	-	hypothetical protein
+167807..169012	-	401	218561851	-	Cj0172c	-	COG1748E	putative saccharopine dehydrogenase
+169054..169962	-	302	218561852	cfbpC	Cj0173c	-	COG3842E	putative iron-uptake ABC transporter ATP-binding protein
+169946..171562	-	538	218561853	cfbpB	Cj0174c	-	COG1178P	putative iron-uptake ABC transporter permease
+171562..172566	-	334	218561854	cfbpA	Cj0175c	-	COG1840P	putative iron-uptake ABC transporter,periplasmic iron-binding protein
+172563..172694	-	43	218561855	-	Cj0176c	-	-	putative lipoprotein
+172916..173767	+	283	218561856	-	Cj0177	-	COG3016S	putative iron transport protein
+173764..176031	+	755	218561857	-	Cj0178	-	COG1629P	putative TonB-denpendent outer membrane receptor
+176043..176804	+	253	218561858	exbB1	Cj0179	-	COG0811U	biopolymer transport protein
+176791..177201	+	136	218561859	exbD1	Cj0180	-	COG0848U	biopolymer transport protein
+177203..177949	+	248	218561860	tonB1	Cj0181	-	COG0810M	TonB transport protein
+177995..179200	+	401	218561861	-	Cj0182	-	COG1133I	putative transporter
+179299..180657	+	452	218561862	-	Cj0183	-	COG1253R	putative integral membrane protein
+180702..181856	-	384	218561863	-	Cj0184c	-	COG4639R	putative serine/threonine protein phosphatase
+181866..182075	-	69	218561864	-	Cj0185c	-	COG2824P	putative phnA domain protein
+182068..182787	-	239	218561865	-	Cj0186c	-	COG0861P	putative TerC family integral membrane protein
+182859..183425	-	188	218561866	purN	Cj0187c	-	COG0299F	phosphoribosylglycinamide formyltransferase
+183416..184786	-	456	218561867	-	Cj0188c	-	COG0063G	putative kinase
+184770..185468	-	232	218561868	-	Cj0189c	-	COG1432S	hypothetical protein
+185470..186975	-	501	218561869	-	Cj0190c	-	COG0606O	hypothetical protein
+186972..187499	-	175	218561870	def	Cj0191c	-	COG0242J	peptide deformylase
+187535..188119	-	194	218561871	clpP	Cj0192c	-	COG0740OU	ATP-dependent Clp protease proteolytic subunit
+188119..189453	-	444	218561872	tig	Cj0193c	-	COG0544O	trigger factor
+189596..190168	+	190	218561873	folE	Cj0194	-	COG0302H	GTP cyclohydrolase I
+190168..191553	+	461	218561874	fliI	Cj0195	-	COG1157NU	flagellum-specific ATP synthase
+191556..192893	-	445	218561875	purF	Cj0196c	-	COG0034F	amidophosphoribosyltransferase
+192895..193623	-	242	218561876	dapB	Cj0197c	-	COG0289E	dihydrodipicolinate reductase
+193686..194867	-	393	218561877	-	Cj0198c	-	COG2256L	recombination factor protein RarA
+194867..195988	-	373	218561878	-	Cj0199c	-	-	putative periplasmic protein
+196123..196470	-	115	218561879	-	Cj0200c	-	-	putative periplasmic protein
+196534..197139	-	201	218561880	-	Cj0201c	-	-	putative integral membrane protein
+197123..197464	-	113	218561881	-	Cj0202c	-	-	hypothetical protein
+197707..199053	+	448	218561882	-	Cj0203	-	COG2851C	putative citrate transporter
+199236..201233	+	665	218561883	-	Cj0204	-	COG1297S	putative oligopeptide transporter, OPT family
+201307..202110	+	267	218561884	uppP	Cj0205	-	COG1968V	undecaprenyl-diphosphatase
+202241..204049	+	602	218561885	thrS	Cj0206	-	COG0441J	threonyl-tRNA synthetase
+204046..204564	+	172	218561886	infC	Cj0207	-	COG0290J	translation initiation factor IF-3
+204603..205694	+	363	218561887	-	Cj0208	-	COG3392L	putative DNA modification methylase
+209279..210307	+	342	218561888	argC	Cj0224	-	COG0002E	N-acetyl-gamma-glutamyl-phosphate reductase
+210317..210763	+	148	218561889	-	Cj0225	-	COG0456R	putative acetyltransferase
+210767..211612	+	281	218561890	argB	Cj0226	-	COG0548E	acetylglutamate kinase
+211616..212803	+	395	218561891	argD	Cj0227	-	COG4992E	putative acetylornithine/succinyldiaminopimelate aminotransferase
+212822..213451	-	209	218561892	pcm	Cj0228c	-	COG2518O	protein-L-isoaspartate O-methyltransferase
+213540..214088	+	182	218561893	-	Cj0229	-	COG0663R	putative acetyltransferase
+214057..215430	-	457	218561894	-	Cj0230c	-	COG1488H	nicotinate phosphoribosyltransferase
+215417..216439	-	340	218561895	nrdF	Cj0231c	-	COG0208F	ribonucleotide-diphosphate reductase subunit beta
+216453..216863	-	136	218561896	-	Cj0232c	-	COG1714S	putative integral membrane protein
+216864..217472	-	202	218561897	pyrE	Cj0233c	-	COG0461F	orotate phosphoribosyltransferase
+217475..218038	-	187	218561898	frr	Cj0234c	-	COG0233J	ribosome recycling factor
+218048..218419	-	123	218561899	secG	Cj0235c	-	COG1314U	preprotein translocase subunit SecG
+218523..219218	-	231	218561900	-	Cj0236c	-	COG0670R	putative integral membrane protein
+219378..220013	+	211	218561901	cynT	Cj0237	-	COG0288P	carbonic anyhydrase
+220010..221893	+	627	218561902	-	Cj0238	-	COG0668M	putative mechanosensitive ion channel family protein
+221916..222887	-	323	218561903	-	Cj0239c	-	COG0822C	NifU protein
+222897..224078	-	393	218561904	iscS	Cj0240c	-	COG1104E	cysteine desulfurase
+224256..224657	-	133	218561905	-	Cj0241c	-	COG2703P	putative iron-binding protein
+224794..225960	-	388	218561906	-	Cj0243c	-	-	hypothetical protein
+226116..226307	+	63	218561907	rpmI	Cj0244	-	COG0291J	50S ribosomal protein L35
+226401..226754	+	117	218561908	rplT	Cj0245	-	COG0292J	50S ribosomal protein L20
+226807..227934	-	375	218561909	-	Cj0246c	-	COG0840NT	putative MCP-domain signal transduction protein
+227910..228443	-	177	218561910	-	Cj0247c	-	-	hypothetical protein
+228946..229803	+	285	218561911	-	Cj0248	-	COG1639T	hypothetical protein
+229831..230310	+	159	218561912	-	Cj0249	-	-	hypothetical protein
+230279..231589	-	436	218561913	-	Cj0250c	-	COG2814G	putative MFS transport protein
+231592..231747	-	51	218561914	-	Cj0251c	-	-	highly acidic protein
+231840..232313	+	157	218561915	moaC	Cj0252	-	COG0315H	molybdenum cofactor biosynthesis protein MoaC
+232291..232554	+	87	218561916	-	Cj0253	-	-	hypothetical protein
+232544..233704	+	386	218561917	-	Cj0254	-	-	hypothetical protein
+233723..234481	-	252	218561918	exoA	Cj0255c	-	COG0708L	exodeoxyribonuclease
+234599..236137	+	512	218561919	-	Cj0256	-	COG2194R	putative sulfatase family protein
+236134..236490	+	118	218561920	dgkA	Cj0257	-	COG0818M	diacylglycerol kinase
+236487..236732	+	81	218561921	-	Cj0258	-	-	ArsR family regulatory protein
+236722..237729	+	335	218561922	pyrC	Cj0259	-	COG0418F	dihydroorotase
+237761..237976	-	71	218561923	-	Cj0260c	-	-	hypothetical protein
+238032..238751	-	239	218561924	-	Cj0261c	-	COG2226H	putative SAM-dependent methyltransferase
+238832..240829	-	665	218561925	-	Cj0262c	-	COG0840NT	putative methyl-accepting chemotaxis signal transduction protein
+241022..241897	+	291	218561926	-	Cj0263	-	COG0428P	zinc transporter ZupT
+241921..244437	-	838	218561927	-	Cj0264c	-	COG0243C	molybdopterin containing oxidoreductase
+244448..245023	-	191	218561928	-	Cj0265c	-	COG3005C	putative cytochrome C-type haem-binding periplasmic protein
+245504..246013	-	169	218561929	-	Cj0266c	-	-	putative integral membrane protein
+246013..246543	-	176	218561930	-	Cj0267c	-	-	putative integral membrane protein
+246555..247643	-	362	218561931	-	Cj0268c	-	COG0330O	putative transmembrane protein
+247656..248570	-	304	218561932	ilvE	Cj0269c	-	COG0115EH	branched-chain amino acid aminotransferase
+248747..248953	+	68	218561933	-	Cj0270	-	COG1942R	putative tautomerase family protein
+248950..249405	+	151	218561934	-	Cj0271	-	COG1225O	bacterioferritin comigratory protein
+249405..250496	+	363	218561935	-	Cj0272	-	COG1636S	hypothetical protein
+250590..251030	+	146	218561936	fabZ	Cj0273	-	COG0764I	(3R)-hydroxymyristoyl-ACP dehydratase
+251030..251821	+	263	218561937	lpxA	Cj0274	-	COG1043M	UDP-N-acetylglucosamine acyltransferase
+251784..253037	+	417	218561938	clpX	Cj0275	-	COG1219O	ATP-dependent protease ATP-binding subunit ClpX
+253049..254089	+	346	218561939	mreB	Cj0276	-	COG1077D	rod shape-determining protein MreB
+254079..254828	+	249	218561940	mreC	Cj0277	-	COG1792M	rod shape-determining protein MreC
+255089..258358	+	1089	218561941	carB	Cj0279	-	COG0458EF	carbamoyl phosphate synthase large subunit
+258355..258777	+	140	218561942	-	Cj0280	-	COG0009J	hypothetical protein
+258778..259755	-	325	218561943	tal	Cj0281c	-	COG0176G	transaldolase
+259755..260378	-	207	218561944	serB	Cj0282c	-	COG0560E	putative phosphoserine phosphatase
+260378..260899	-	173	218561945	cheW	Cj0283c	-	COG0835NT	chemotaxis protein
+260904..263213	-	769	218561946	cheA	Cj0284c	-	COG0643NT	chemotaxis histidine kinase
+263217..264173	-	318	218561947	cheV	Cj0285c	-	COG0835NT	chemotaxis protein
+264166..264783	-	205	218561948	-	Cj0286c	-	COG2908S	hypothetical protein
+264934..265419	-	161	218561949	greA	Cj0287c	-	COG0782K	transcription elongation factor GreA
+265431..266525	-	364	218561950	lpxB	Cj0288c	-	COG0763M	ipid-A-disaccharide synthase
+266622..267374	-	250	218561951	peb3	Cj0289c	-	COG4588R	major antigenic peptide PEB3
+269064..269840	+	258	218561952	surE	Cj0293	-	COG0496R	stationary phase survival protein SurE
+269830..270489	+	219	218561953	-	Cj0294	-	COG1179H	putative MoeB/ThiF family protein
+270473..270931	+	152	218561954	-	Cj0295	-	COG0456R	putative acetyltransferase
+271041..271421	-	126	218561955	panD	Cj0296c	-	COG0853H	aspartate alpha-decarboxylase
+271418..272266	-	282	218561956	panC	Cj0297c	-	COG0414H	pantoate--beta-alanine ligase
+272277..273101	-	274	218561957	panB	Cj0298c	-	COG0413H	3-methyl-2-oxobutanoate hydroxymethyltransferase
+273321..274094	+	257	218561958	-	Cj0299	-	COG2602V	putative periplasmic beta-lactamase
+274179..275063	-	294	218561959	modC	Cj0300c	-	COG1118P	putative molybdenum transport ATP-binding protein
+275060..275734	-	224	218561960	modB	Cj0301c	-	COG4149P	putative molybdenum transport system permease
+275727..276128	-	133	218561961	-	Cj0302c	-	COG3585H	putative molybdenum-pterin binding protein
+276125..276874	-	249	218561962	modA	Cj0303c	-	COG0725P	putative molybdate-binding lipoprotein
+276925..277611	-	228	218561963	bioC	Cj0304c	-	COG4106R	putative biotin synthesis protein
+277608..278219	-	203	218561964	-	Cj0305c	-	COG2830S	hypothetical protein
+278216..279358	-	380	218561965	bioF	Cj0306c	-	COG0156H	8-amino-7-oxononanoate synthase
+279426..280709	+	427	218561966	bioA	Cj0307	-	COG0161H	adenosylmethionine--8-amino-7-oxononanoate transaminase
+280696..281301	-	201	218561967	bioD	Cj0308c	-	COG0132H	putative dethiobiotin synthetase
+281311..281625	-	104	218561968	-	Cj0309c	-	COG2076P	putative efflux protein
+281629..281967	-	112	218561969	-	Cj0310c	-	COG2076P	putative efflux protein
+282101..282637	+	178	218561970	-	Cj0311	-	COG1825J	50S ribosomal protein L25/general stress protein Ctc
+282634..283179	+	181	218561971	pth	Cj0312	-	COG0193J	peptidyl-tRNA hydrolase
+283181..284239	+	352	218561972	-	Cj0313	-	COG0795R	putative integral membrane protein
+284283..285491	+	402	218561973	lysA	Cj0314	-	COG0019E	diaminopimelate decarboxylase
+285493..286260	+	255	218561974	-	Cj0315	-	COG0647G	putative HAD-superfamily hydrolase
+286248..287321	+	357	218561975	pheA	Cj0316	-	COG0077E	chorismate mutase/prephenate dehydratase
+287311..288405	+	364	218561976	hisC	Cj0317	-	COG0079E	histidinol-phosphate aminotransferase
+288457..290139	+	560	218561977	fliF	Cj0318	-	COG1766NU	flagellar MS-ring protein
+290139..291167	+	342	218561978	fliG	Cj0319	-	COG1536N	flagellar motor switch protein G
+291175..292005	+	276	218561979	fliH	Cj0320	-	COG1317NU	flagellar assembly protein H
+291998..293845	+	615	218561980	dxs	Cj0321	-	COG1154HI	1-deoxy-D-xylulose-5-phosphate synthase
+293931..294341	+	136	218561981	perR	Cj0322	-	COG0735P	peroxide stress regulator
+294387..295583	+	398	218561982	-	Cj0323	-	-	hypothetical protein
+295586..296293	+	235	218561983	ubiE	Cj0324	-	COG2226H	ubiquinone/menaquinone biosynthesis methyltransferase
+296290..297453	+	387	218561984	xseA	Cj0325	-	COG1570L	exodeoxyribonuclease VII large subunit
+297463..298539	+	358	218561985	serC	Cj0326	-	COG1932HE	phosphoserine aminotransferase
+298536..298886	+	116	218561986	-	Cj0327	-	COG0251J	putative endoribonuclease L-PSP family protein
+298883..299857	-	324	218561987	fabH	Cj0328c	-	COG0332I	3-oxoacyl-(acyl carrier protein) synthase III
+299850..300836	-	328	218561988	plsX	Cj0329c	-	COG0416I	putative glycerol-3-phosphate acyltransferase PlsX
+300842..300988	-	48	218561989	rpmF	Cj0330c	-	COG0333J	50S ribosomal protein L32
+301012..301365	-	117	218561990	-	Cj0331c	-	-	hypothetical protein
+301366..301779	-	137	218561991	ndk	Cj0332c	-	COG0105F	nucleoside diphosphate kinase
+301892..302176	-	94	218561992	fdxA	Cj0333c	-	COG1142C	ferredoxin
+302383..302979	+	198	218561993	ahpC	Cj0334	-	COG0450O	alkyl hydroperoxide reductase
+303098..304186	+	362	218561994	flhB	Cj0335	-	COG1377NU	flagellar biosynthesis protein FlhB
+304192..304935	-	247	218561995	motB	Cj0336c	-	COG1360N	flagellar motor protein MotB
+304938..305714	-	258	218561996	motA	Cj0337c	-	COG1291N	flagellar motor protein MotA
+305730..308369	-	879	218561997	polA	Cj0338c	-	COG0749L	DNA polymerase I
+308533..309894	+	453	218561998	-	Cj0339	-	COG2271G	putative MFS transport protein
+309891..310898	+	335	218561999	-	Cj0340	-	COG1957F	putative nucleoside hydrolase
+310854..311297	-	147	218562000	-	Cj0341c	-	COG1238S	putative integral membrane protein
+311302..314127	-	941	218562001	uvrA	Cj0342c	-	COG0178L	excinuclease ABC subunit A
+314200..314985	-	261	218562002	-	Cj0343c	-	-	putative integral membrane protein
+315108..315233	+	41	218562003	-	Cj0344	-	-	hypothetical protein
+315398..316648	+	416	218562004	trpE	Cj0345	-	COG0147EH	putative anthranilate synthase component I
+316645..318246	+	533	218562005	trpD	Cj0346	-	COG0547E	anthranilate synthase component II
+318233..318832	+	199	218562006	trpF	Cj0347	-	COG0135E	N-(5'-phosphoribosyl)anthranilate isomerase
+318829..320007	+	392	218562007	trpB	Cj0348	-	COG0133E	tryptophan synthase subunit beta
+320000..320749	+	249	218562008	trpA	Cj0349	-	COG0159E	tryptophan synthase subunit alpha
+320820..321242	+	140	218562009	-	Cj0350	-	-	hypothetical protein
+321242..321550	+	102	218562010	fliN	Cj0351	-	COG1886NU	flagellar motor switch protein
+321551..322348	+	265	218562011	-	Cj0352	-	-	putative transmembrane protein
+322345..323805	-	486	218562012	-	Cj0353c	-	COG0248FP	phosphatase
+323805..324050	-	81	218562013	fdxB	Cj0354c	-	COG1149C	ferredoxin
+324163..324834	-	223	218562014	-	Cj0355c	-	COG0745TK	two-component regulator
+324913..325230	-	105	218562015	folB	Cj0356c	-	COG1539H	putative dihydroneopterin aldolase
+325215..325823	-	202	218562016	-	Cj0357c	-	COG0344S	putative glycerol-3-phosphate acyltransferase PlsY
+326024..327049	+	341	218562017	-	Cj0358	-	COG1858P	putative cytochrome C551 peroxidase
+327143..328480	+	445	218562018	glmM	Cj0360	-	COG1109G	phosphoglucosamine mutase
+328473..328943	+	156	218562019	lspA	Cj0361	-	COG0597MU	lipoprotein signal peptidase
+328927..329379	+	150	218562020	-	Cj0362	-	COG1981S	putative integral membrane protein
+329376..330722	-	448	218562021	-	Cj0363c	-	COG0635H	coproporphyrinogen III oxidase
+330851..331102	+	83	218562022	-	Cj0364	-	-	hypothetical protein
+331125..332603	-	492	218562023	cmeC	Cj0365c	-	COG1538MU	outer membrane channel protein CmeC
+332596..335718	-	1040	218562024	cmeB	Cj0366c	-	COG0841V	inner membrane efflux transporter CmeB
+335718..336821	-	367	218562025	cmeA	Cj0367c	-	COG0845M	periplasmic fusion protein CmeA
+336916..337548	-	210	218562026	cmeR	Cj0368c	-	COG1309K	transcriptional regulator CmeR
+337535..338911	-	458	218562027	-	Cj0369c	-	COG0348C	putative ferredoxin domain-containing integral membrane protein
+339071..339283	+	70	218562028	rpsU	Cj0370	-	COG0828J	30S ribosomal protein S21
+339403..340008	+	201	218562029	-	Cj0371	-	-	hypothetical protein
+340018..341187	+	389	218562030	-	Cj0372	-	COG0754E	putative glutathionylspermidine synthase
+341190..342125	+	311	218562031	-	Cj0373	-	COG1052CHR	2-hydroxyacid dehydrogenase
+342115..342606	+	163	218562032	-	Cj0374	-	COG1666S	putative nucleotide-binding protein
+342615..343091	+	158	218562033	-	Cj0375	-	-	putative lipoprotein
+343102..343926	+	274	218562034	-	Cj0376	-	-	putative periplasmic protein
+343926..345638	+	570	218562035	-	Cj0377	-	COG0464O	putative AAA family ATPase
+345635..346174	-	179	218562036	-	Cj0378c	-	COG2717S	putative ferric reductase-like transmembrane protein
+346174..347067	-	297	218562037	-	Cj0379c	-	COG2041R	putative sulfite oxidase subunit YedY
+347123..347908	-	261	218562038	-	Cj0380c	-	-	hypothetical protein
+347905..348744	-	279	218562039	pyrF	Cj0381c	-	COG0284F	orotidine 5'-phosphate decarboxylase
+348741..349139	-	132	218562040	nusB	Cj0382c	-	COG0781K	transcription antitermination protein NusB
+349139..349603	-	154	218562041	ribH	Cj0383c	-	COG0054H	6,7-dimethyl-8-ribityllumazine synthase
+349600..350415	-	271	218562042	kdsA	Cj0384c	-	COG2877M	2-dehydro-3-deoxyphosphooctonate aldolase
+350412..351344	-	310	218562043	-	Cj0385c	-	COG2510S	putative integral membrane protein
+351446..352828	+	460	218562044	engA	Cj0386	-	COG1160R	GTP-binding protein EngA
+352815..353312	+	165	218562045	aroK	Cj0387	-	COG0703E	shikimate kinase
+353309..354268	+	319	218562046	trpS	Cj0388	-	COG0180J	tryptophanyl-tRNA synthetase
+354279..355514	+	411	218562047	serS	Cj0389	-	COG0172J	seryl-tRNA synthetase
+355524..357986	+	820	218562048	-	Cj0390	-	-	putative transmembrane protein
+358017..358652	-	211	218562049	-	Cj0391c	-	-	hypothetical protein
+358750..360192	-	480	218562050	pyk	Cj0392c	-	COG0469G	pyruvate kinase
+360241..361587	-	448	218562051	mqo	Cj0393c	-	COG0579R	putative malate:quinone oxidoreductase
+361706..362335	-	209	218562052	-	Cj0394c	-	COG1521K	pantothenate kinase
+362322..362612	-	96	218562053	-	Cj0395c	-	-	hypothetical protein
+362609..363607	-	332	218562054	-	Cj0396c	-	-	putative lipoprotein
+363604..364182	-	192	218562055	-	Cj0397c	-	-	hypothetical protein
+364326..364610	+	94	218562056	gatC	Cj0398	-	COG0721J	aspartyl/glutamyl-tRNA amidotransferase subunit C
+364678..365241	+	187	218562057	-	Cj0399	-	COG1286R	colicin V production protein
+365243..365716	+	157	218562058	fur	Cj0400	-	COG0735P	ferric uptake regulator
+365717..367222	+	501	218562059	lysS	Cj0401	-	COG1190J	lysyl-tRNA synthetase
+367219..368463	+	414	218562060	glyA	Cj0402	-	COG0112E	serine hydroxymethyltransferase
+368460..369005	+	181	218562061	-	Cj0403	-	-	hypothetical protein
+369019..369855	+	278	218562062	-	Cj0404	-	-	putative transmembrane protein
+369852..370640	+	262	218562063	aroE	Cj0405	-	COG0169E	shikimate 5-dehydrogenase
+370715..371614	-	299	218562064	-	Cj0406c	-	-	putative lipoprotein
+371704..372519	+	271	218562065	lgt	Cj0407	-	COG0682M	prolipoprotein diacylglyceryl transferase
+372589..373371	+	260	218562066	frdC	Cj0408	-	COG2009C	fumarate reductase cytochrome b-556 subunit
+373355..375346	+	663	218562067	frdA	Cj0409	-	COG1053C	fumarate reductase flavoprotein subunit
+375339..376064	+	241	218562068	frdB	Cj0410	-	COG0479C	fumarate reductase iron-sulfur subunit
+376092..378278	+	728	218562069	-	Cj0411	-	COG0486R	putative ATP/GTP binding protein
+378268..380097	+	609	218562070	-	Cj0412	-	COG3596R	putative ATP/GTP binding protein
+380097..380801	+	234	218562071	-	Cj0413	-	COG0790R	putative periplasmic protein
+380937..381665	+	242	218562072	-	Cj0414	-	-	putative oxidoreductase subunit
+381667..383388	+	573	218562073	-	Cj0415	-	COG2303E	putative GMC oxidoreductase subunit
+383559..383657	+	32	218562074	-	Cj0416	-	-	hypothetical protein
+383677..383823	+	48	218562075	-	Cj0417	-	-	hypothetical protein
+383947..384651	-	234	218562076	-	Cj0418c	-	-	hypothetical protein
+384759..385121	+	120	218562077	-	Cj0419	-	COG0537FGR	putative histidine triad (HIT) family protein
+385195..385767	+	190	218562078	-	Cj0420	-	COG2353S	putative periplasmic protein
+385772..386728	-	318	218562079	-	Cj0421c	-	-	putative integral membrane protein
+386790..386999	-	69	218562080	-	Cj0422c	-	-	putative H-T-H containing protein
+387168..387395	+	75	218562081	-	Cj0423	-	-	putative integral membrane protein
+387404..388036	+	210	218562082	-	Cj0424	-	COG2849S	putative acidic periplasmic protein
+388049..388465	+	138	218562083	-	Cj0425	-	-	putative periplasmic protein
+388595..390172	+	525	218562084	-	Cj0426	-	COG0488R	putative ABC transporter ATP-binding protein
+390162..390497	+	111	218562085	-	Cj0427	-	-	hypothetical protein
+390572..390955	+	127	218562086	-	Cj0428	-	-	hypothetical protein
+390999..391583	-	194	218562087	-	Cj0429c	-	COG1739S	hypothetical protein
+391711..392937	+	408	218562088	-	Cj0430	-	-	putative integral membrane protein
+392930..393544	+	204	218562089	-	Cj0431	-	-	putative periplasmic ATP/GTP-binding protein
+399936..401144	-	402	218562090	murD	Cj0432c	-	COG0771M	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate synthetase
+401144..402205	-	353	218562091	mraY	Cj0433c	-	COG0472M	phospho-N-acetylmuramoyl-pentapeptide-transferase
+402285..403763	+	492	218562092	pgm	Cj0434	-	COG0696G	phosphoglyceromutase
+403835..404578	+	247	218562093	fabG	Cj0435	-	COG1028IQR	3-ketoacyl-(acyl-carrier-protein) reductase
+404585..404995	+	136	218562094	-	Cj0436	-	COG5015S	putative pyridoxamine 5'-phosphate oxidase
+405333..407168	+	611	218562095	sdhA	Cj0437	-	COG1053C	succinate dehydrogenase flavoprotein subunit
+407165..408130	+	321	218562096	sdhB	Cj0438	-	COG0479C	putative succinate dehydrogenase iron-sulfur protein
+408134..408991	+	285	218562097	sdhC	Cj0439	-	COG2048C	putative succinate dehydrogenase subunit C
+409015..409683	-	222	218562098	-	Cj0440c	-	COG0819K	putative transcriptional regulator
+409793..410026	+	77	218562099	acpP	Cj0441	-	COG0236IQ	acyl carrier protein
+410053..411267	+	404	218562100	fabF	Cj0442	-	COG0304IQ	3-oxoacyl-(acyl carrier protein) synthase II
+411269..412207	+	312	218562101	accA	Cj0443	-	COG0825I	acetyl-CoA carboxylase carboxyltransferase subunit alpha
+414516..415112	+	198	218562102	-	Cj0447	-	-	putative NUDIX hydrolase family protein
+415144..416241	-	365	218562103	-	Cj0448c	-	COG0840NT	putative MCP-type signal transduction protein
+416251..416466	-	71	218562104	-	Cj0449c	-	COG2841S	hypothetical protein
+416651..416845	-	64	218562105	rpmB	Cj0450c	-	COG0227J	50S ribosomal protein L28
+416985..417632	+	215	218562106	rep	Cj0451	-	COG0036G	ribulose-phosphate 3-epimerase
+417629..418390	+	253	218562107	dnaQ	Cj0452	-	COG2176L	DNA polymerase III subunit epsilon
+418573..419865	+	430	218562108	thiC	Cj0453	-	COG0422H	thiamine biosynthesis protein ThiC
+419857..420426	-	189	218562109	-	Cj0454c	-	-	hypothetical protein
+420548..420892	-	114	218562110	-	Cj0455c	-	-	hypothetical protein
+420889..421848	-	319	218562111	-	Cj0456c	-	-	hypothetical protein
+421850..422479	-	209	218562112	-	Cj0457c	-	COG2121S	putative lipoprotein
+422463..423764	-	433	218562113	miaB	Cj0458c	-	COG0621J	(dimethylallyl)adenosine tRNA methylthiotransferase
+423761..424027	-	88	218562114	-	Cj0459c	-	-	hypothetical protein
+424131..425219	+	362	218562115	nusA	Cj0460	-	COG0195K	transcription elongation factor NusA
+425235..426422	-	395	218562116	-	Cj0461c	-	-	putative MFS transport protein
+426496..427542	+	348	218562117	-	Cj0462	-	COG1060HR	hypothetical protein
+427542..428762	+	406	218562118	-	Cj0463	-	COG0612R	zinc protease-like protein
+428752..430575	+	607	218562119	recG	Cj0464	-	COG1200LK	ATP-dependent DNA helicase RecG
+430572..430955	-	127	218562120	ctb	Cj0465c	-	COG2346R	group III truncated haemoglobin
+431050..431646	+	198	218562121	nssR	Cj0466	-	COG0664T	transcriptional regulator
+431662..432363	+	233	218562122	-	Cj0467	-	COG0765E	amino-acid ABC transporter integral membrane protein
+432356..433012	+	218	218562123	-	Cj0468	-	COG0765E	amino-acid ABC transporter integral membrane protein
+433014..433775	+	253	218562124	-	Cj0469	-	COG1126E	amino-acid ABC transporter ATP-binding protein
+434408..435607	+	399	218562125	tuf	Cj0470	-	COG0050J	elongation factor Tu
+435660..435818	+	52	218562126	rpmG	Cj0471	-	COG0267J	50S ribosomal protein L33
+435925..436104	+	59	218562127	secE	Cj0472	-	COG0690U	preprotein translocase subunit SecE
+436114..436647	+	177	218562128	nusG	Cj0473	-	COG0250K	transcription antitermination protein NusG
+436673..437098	+	141	218562129	rplK	Cj0474	-	COG0080J	50S ribosomal protein L11
+437153..437854	+	233	218562130	rplA	Cj0475	-	COG0081J	50S ribosomal protein L1
+438006..438485	+	159	218562131	rplJ	Cj0476	-	COG0244J	50S ribosomal protein L10
+438506..438883	+	125	218562132	rplL	Cj0477	-	COG0222J	50S ribosomal protein L7/L12
+438992..443128	+	1378	218562133	rpoB	Cj0478	-	COG0085K	DNA-directed RNA polymerase subunit beta
+443121..447674	+	1517	218562134	rpoC	Cj0479	-	COG0086K	DNA-directed RNA polymerase subunit beta'
+447705..448466	-	253	218562135	-	Cj0480c	-	COG1414K	putative transcriptional regulator
+448697..449605	+	302	218562136	dapA	Cj0481	-	COG0329EM	putative dihydrodipicolinate synthase
+449602..449865	+	87	218562137	uxaA'	Cj0482	-	COG2721G	putative altronate hydrolase N-terminus
+449862..451034	+	390	218562138	uxaA'	Cj0483	-	COG2721G	putative altronate hydrolase C-terminus
+451046..452278	+	410	218562139	-	Cj0484	-	COG2271G	putative MFS transport protein
+452320..453108	+	262	218562140	-	Cj0485	-	COG1028IQR	short chain dehydrogenase
+453119..454375	+	418	218562141	-	Cj0486	-	COG0738G	putative sugar transporter
+454359..455129	+	256	218562142	-	Cj0487	-	COG3618R	putative amidohydrolase
+455130..455447	+	105	218562143	-	Cj0488	-	COG3254S	hypothetical protein
+455461..455682	+	73	218562144	ald'	Cj0489	-	COG1012C	putative aldehyde dehydrogenase N-terminus
+455718..456899	+	393	218562145	ald'	Cj0490	-	COG1012C	putative aldehyde dehydrogenase C-terminus
+457227..457613	+	128	218562146	rpsL	Cj0491	-	COG0048J	30S ribosomal protein S12
+457683..458153	+	156	218562147	rpsG	Cj0492	-	COG0049J	30S ribosomal protein S7
+458166..460241	+	691	218562148	fusA	Cj0493	-	COG0480J	elongation factor G
+460364..460513	+	49	218562149	-	Cj0494	-	-	putative exporting protein
+460519..461220	+	233	218562150	-	Cj0495	-	COG4123R	putative methyltransferase domain protein
+461210..461584	+	124	218562151	-	Cj0496	-	COG0727R	hypothetical protein
+461557..462834	+	425	218562152	-	Cj0497	-	-	putative lipoprotein
+462831..463607	+	258	218562153	trpC	Cj0498	-	COG0134E	indole-3-glycerol-phosphate synthase
+463617..464102	+	161	218562154	-	Cj0499	-	COG0537FGR	putative histidine triad (HIT) family protein
+464092..465090	+	332	218562155	-	Cj0500	-	COG2603R	tRNA 2-selenouridine synthase
+466660..467571	-	303	218562156	hemH	Cj0503c	-	COG0276H	ferrochelatase
+467568..468434	-	288	218562157	-	Cj0504c	-	COG0673R	putative oxidoreductase
+468439..469512	-	357	218562158	-	Cj0505c	-	COG0399M	putative DegT family aminotransferase
+469627..472155	+	842	218562159	alaS	Cj0506	-	COG0013J	alanyl-tRNA synthetase
+472155..472706	+	183	218562160	maf	Cj0507	-	COG0424D	Maf-like protein
+472703..474634	+	643	218562161	pbpA	Cj0508	-	COG0744M	penicillin-binding protein
+474662..477235	-	857	218562162	clpB	Cj0509c	-	COG0542O	ATP-dependent Clp protease ATP-binding subunit
+477347..477637	-	96	218562163	-	Cj0510c	-	COG1937S	hypothetical protein
+477755..479089	+	444	218562164	-	Cj0511	-	COG0793M	putative secreted protease
+479091..479801	+	236	218562165	purC	Cj0512	-	COG0152F	phosphoribosylaminoimidazole-succinocarboxamide synthase
+479810..480055	+	81	218562166	purS	Cj0513	-	COG1828F	phosphoribosylformylglycinamidine synthase
+480057..480728	+	223	218562167	purQ	Cj0514	-	COG0047F	phosphoribosylformylglycinamidine synthase I
+480700..481896	+	398	218562168	-	Cj0515	-	-	putative periplasmic protein
+481877..482569	+	230	218562169	plsC	Cj0516	-	COG0204I	putative 1-acyl-SN-glycerol-3-phosphate acyltransferase
+482563..482931	+	122	218562170	crcB	Cj0517	-	COG0239D	CrcB protein
+483003..484829	+	608	218562171	htpG	Cj0518	-	COG0326O	heat shock protein 90
+484826..485143	+	105	218562172	-	Cj0519	-	COG0607P	putative rhodanese-like domain protein
+485143..485577	+	144	218562173	-	Cj0520	-	-	hypothetical protein
+485698..486201	+	167	218562174	-	Cj0522	-	COG1283P	putative Na+/Pi cotransporter protein
+486213..486488	+	91	218562175	-	Cj0523	-	COG1283P	hypothetical protein
+486642..487343	+	233	218562176	-	Cj0524	-	-	hypothetical protein
+487340..489148	-	602	218562177	pbpB	Cj0525c	-	COG0768M	putative penicillin-binding protein
+489155..489451	-	98	218562178	fliE	Cj0526c	-	COG1677NU	flagellar hook-basal body protein FliE
+489458..489952	-	164	218562179	flgC	Cj0527c	-	COG1558N	flagellar basal body rod protein FlgC
+489962..490393	-	143	218562180	flgB	Cj0528c	-	COG1815N	flagellar basal body rod protein FlgB
+490474..491475	-	333	218562181	-	Cj0529c	-	COG1559R	putative aminodeoxychorismate lyase family protein
+491390..493960	+	856	218562182	-	Cj0530	-	-	putative periplasmic protein
+494077..496281	+	734	218562183	icd	Cj0531	-	COG2838C	isocitrate dehydrogenase
+496278..497180	+	300	218562184	mdh	Cj0532	-	COG0039C	malate dehydrogenase
+497181..498344	+	387	218562185	sucC	Cj0533	-	COG0045C	succinyl-CoA synthetase subunit beta
+498354..499223	+	289	218562186	sucD	Cj0534	-	COG0074C	succinyl-coA synthetase alpha chain
+499238..499549	+	103	218562187	oorD	Cj0535	-	COG1146C	2-oxoglutarate-acceptor oxidoreductase subunit OorD
+499558..500682	+	374	218562188	oorA	Cj0536	-	COG0674C	2-oxoglutarate-acceptor oxidoreductase subunit OorA
+500683..501528	+	281	218562189	oorB	Cj0537	-	COG1013C	2-oxoglutarate-acceptor oxidoreductase subunit OorB
+501525..502082	+	185	218562190	oorC	Cj0538	-	COG1014C	2-oxoglutarate-acceptor oxidoreductase subunit OorC
+502221..502484	+	87	218562191	-	Cj0539	-	-	hypothetical protein
+502487..503023	+	178	218562192	-	Cj0540	-	-	putative exporting protein
+503037..503930	+	297	218562193	-	Cj0541	-	COG0142H	polyprenyl synthetase
+503930..505228	+	432	218562194	hemA	Cj0542	-	COG0373H	glutamyl-tRNA reductase
+505212..506921	+	569	218562195	proS	Cj0543	-	COG0442J	prolyl-tRNA synthetase
+506918..507307	+	129	218562196	-	Cj0544	-	-	putative integral memnbrane protein
+507304..508227	+	307	218562197	hemC	Cj0545	-	COG0181H	porphobilinogen deaminase
+508224..510026	+	600	218562198	ubiD	Cj0546	-	COG0043H	putative 3-octaprenyl-4-hydroxybenzoate carboxy-lyase
+510184..510549	+	121	218562199	flaG	Cj0547	-	COG1334N	flagellar protein FlaG
+510552..512480	+	642	218562200	fliD	Cj0548	-	COG1345N	flagellar capping protein
+512492..512878	+	128	218562201	fliS	Cj0549	-	COG1516NUO	flagellar protein FliS
+512859..513134	+	91	218562202	-	Cj0550	-	-	hypothetical protein
+513566..514135	+	189	218562203	efp	Cj0551	-	COG0231J	elongation factor P
+514295..514987	+	230	218562204	-	Cj0552	-	COG3819S	hypothetical protein
+514974..515927	+	317	218562205	-	Cj0553	-	COG3817S	putative integral membrane protein
+515937..516941	+	334	218562206	-	Cj0554	-	-	hypothetical protein
+517060..518352	+	430	218562207	-	Cj0555	-	COG0471P	putative dicarboxylate carrier protein MatC
+518363..519160	+	265	218562208	-	Cj0556	-	COG3618R	putative amidohydrolase family protein
+519157..520242	-	361	218562209	-	Cj0557c	-	COG1289S	putative integral membrane protein
+520239..521471	-	410	218562210	proA	Cj0558c	-	COG0014E	gamma-glutamyl phosphate reductase
+521542..522477	+	311	218562211	-	Cj0559	-	COG0492O	putative pyridine nucleotide-disulphide oxidoreductase
+522658..523986	+	442	218562212	-	Cj0560	-	COG0534V	putative MATE family transport protein
+524034..524963	-	309	218562213	-	Cj0561c	-	-	putative periplasmic protein
+525117..526493	+	458	218562214	dnaB	Cj0562	-	COG0305L	replicative DNA helicase
+526556..527158	+	200	218562215	-	Cj0563	-	-	hypothetical protein
+527149..527355	+	68	218562216	-	Cj0564	-	-	putative integral membrane protein
+528182..529648	+	488	218562217	-	Cj0566	-	-	hypothetical protein
+529659..529772	+	37	218562218	-	Cj0567	-	-	hypothetical protein
+529974..530255	+	93	218562219	-	Cj0568	-	-	hypothetical protein
+530261..531130	+	289	218562220	-	Cj0569	-	-	hypothetical protein
+531139..532206	+	355	218562221	-	Cj0570	-	-	putative ATP/GTP binding protein
+532203..533075	+	290	218562222	-	Cj0571	-	COG2378K	putative transcriptional regulator
+533373..534392	+	339	218562223	ribA	Cj0572	-	COG0108H	bifunctional 3,4-dihydroxy-2-butanone 4-phosphate synthase/GTP cyclohydrolase II protein
+534404..534847	+	147	218562224	-	Cj0573	-	COG1610S	putative GatB/Yqey family protein
+534865..536565	+	566	218562225	ilvI	Cj0574	-	COG0028EH	acetolactate synthase 3 catalytic subunit
+536562..537026	+	154	218562226	ilvH	Cj0575	-	COG0440E	acetolactate synthase 3 regulatory subunit
+537023..537988	+	321	218562227	lpxD	Cj0576	-	COG1044M	UDP-3-O-[3-hydroxymyristoyl] glucosamine N-acyltransferase
+537977..539005	-	342	218562228	queA	Cj0577c	-	COG0809J	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+538998..539735	-	245	218562229	tatC	Cj0578c	-	COG0805U	sec-independent protein translocase
+539728..540144	-	138	218562230	-	Cj0579c	-	COG1826U	sec-independent translocase
+540202..541269	-	355	218562231	-	Cj0580c	-	COG0635H	coproporphyrinogen III oxidase
+541371..541841	+	156	218562232	-	Cj0581	-	COG0494LR	dinucleoside polyphosphate hydrolase
+541843..543045	+	400	218562233	lysC	Cj0582	-	COG0527E	aspartate kinase
+543046..543582	+	178	218562234	-	Cj0583	-	-	hypothetical protein
+543588..544187	+	199	218562235	-	Cj0584	-	COG0470L	DNA polymerase III subunit delta'
+544189..545331	+	380	218562236	folP	Cj0585	-	COG0294H	dihydropteroate synthase
+545332..547275	+	647	218562237	ligA	Cj0586	-	COG0272L	NAD-dependent DNA ligase LigA
+547256..548260	+	334	218562238	-	Cj0587	-	-	putative integral membrane protein
+548257..549018	+	253	218562239	tlyA	Cj0588	-	COG1189J	putative hemolysin
+548984..549838	+	284	218562240	ribF	Cj0589	-	COG0196H	bifunctional riboflavin kinase/FMN adenylyltransferase
+549825..550535	+	236	218562241	-	Cj0590	-	COG4106R	putative SAM-dependent methyltransferase
+550525..550746	-	73	218562242	-	Cj0591c	-	-	putative lipoprotein
+550743..551177	-	144	218562243	-	Cj0592c	-	-	putative periplasmic protein
+551235..551867	-	210	218562244	-	Cj0593c	-	COG2860S	putative integral membrane protein
+551878..552528	-	216	218562245	-	Cj0594c	-	COG1864F	putative DNA/RNA non-specific endonuclease
+552525..553151	-	208	218562246	nth	Cj0595c	-	COG0177L	endonuclease III
+553232..554053	+	273	218562247	peb4cbf2	Cj0596	-	COG0760O	major antigenic peptide PEB-cell binding factor
+554053..555117	+	354	218562248	fba	Cj0597	-	COG0191G	fructose-bisphosphate aldolase
+555212..556654	+	480	218562249	-	Cj0598	-	COG4372S	hypothetical protein
+556651..557604	+	317	218562250	-	Cj0599	-	COG2885M	putative OmpA family membrane protein
+557591..558466	+	291	218562251	-	Cj0600	-	COG2515E	hypothetical protein
+558458..559801	-	447	218562252	-	Cj0601c	-	COG0733R	putative sodium-dependent transmembrane transport protein
+559852..560520	-	222	218562253	-	Cj0602c	-	COG2258S	MOSC-domain containing protein
+560517..562220	-	567	218562254	dsbD	Cj0603c	-	COG4232OC	putative thiol:disulphide interchange protein
+562315..563196	+	293	218562255	-	Cj0604	-	COG2326S	putative polyphosphate kinase
+563205..564395	+	396	218562256	-	Cj0605	-	COG1473R	putative amidohydrolase
+564474..565646	+	390	218562257	-	Cj0606	-	COG0845M	putative secretion protein HlyD
+565646..567571	+	641	218562258	-	Cj0607	-	COG1136V	ABC transporter transmembrane protein
+567573..568943	+	456	218562259	-	Cj0608	-	COG1538MU	putative outer membrane efflux protein
+568946..570124	-	392	218562260	-	Cj0609c	-	COG2755E	putative periplasmic protein
+570111..571121	-	336	218562261	-	Cj0610c	-	COG2845S	putative periplasmic protein
+571122..572498	-	458	218562262	-	Cj0611c	-	COG1696M	putative acyltransferase family protein
+572541..573044	-	167	218562263	cft	Cj0612c	-	COG1528P	ferritin
+573224..574219	+	331	218562264	pstS	Cj0613	-	COG0226P	putative periplasmic phosphate binding protein
+574229..575143	+	304	218562265	pstC	Cj0614	-	COG0573P	putative phosphate transport system permease
+575140..576228	+	362	218562266	pstA	Cj0615	-	COG0581P	putative phosphate transport system permease
+576225..576965	+	246	218562267	pstB	Cj0616	-	COG1117P	phosphate ABC transporter ATP-binding protein
+577027..577638	+	203	218562268	-	Cj0617	-	-	hypothetical protein
+577608..578255	+	215	218562269	-	Cj0618	-	-	hypothetical protein
+578345..579661	+	438	218562270	-	Cj0619	-	COG0534V	putative MATE family transport protein
+579637..580284	+	215	218562271	-	Cj0620	-	COG1451R	hypothetical protein
+580326..581846	+	506	218562272	-	Cj0621	-	-	hypothetical protein
+581827..584016	+	729	218562273	hypF	Cj0622	-	COG0068O	carbamoyltransferase
+584094..584837	+	247	218562274	hypB	Cj0623	-	COG0378OK	hydrogenase isoenzymes formation protein
+584837..585118	+	93	218562275	hypC	Cj0624	-	COG0298O	hydrogenase isoenzymes formation protein
+585102..586193	+	363	218562276	hypD	Cj0625	-	COG0409O	hydrogenase isoenzymes formation protein
+586190..587164	+	324	218562277	hypE	Cj0626	-	COG0309O	hydrogenase isoenzymes formation protein
+587164..587508	+	114	218562278	hypA	Cj0627	-	COG0375R	hydrogenase expression/formation protein
+587868..591303	+	1144	218562279	-	Cj0628	-	-	putative lipoprotein
+591537..592502	-	321	218562280	-	Cj0630c	-	COG1466L	DNA polymerase III subunit delta
+592495..594429	-	644	218562281	-	Cj0631c	-	COG0557K	putative ribonuclease
+594548..595570	+	340	218562282	ilvC	Cj0632	-	COG0059EH	ketol-acid reductoisomerase
+595574..596656	+	360	218562283	-	Cj0633	-	COG2861S	putative periplasmic protein
+596646..597419	+	257	218562284	dprA	Cj0634	-	COG0758LU	DNA processing protein A
+597416..597799	+	127	218562285	-	Cj0635	-	COG0816L	Holliday junction resolvase-like protein
+597828..598667	+	279	218562286	-	Cj0636	-	COG0144J	NOL1/NOP2/sun family protein
+598843..599340	-	165	218562287	mrsA	Cj0637c	-	COG0225O	methionine sulfoxide reductase A
+599381..599899	-	172	218562288	ppa	Cj0638c	-	COG0221C	inorganic pyrophosphatase
+599909..600487	-	192	218562289	adk	Cj0639c	-	COG0563F	adenylate kinase
+600484..602235	-	583	218562290	aspS	Cj0640c	-	COG0173J	aspartyl-tRNA synthetase
+602326..603186	+	286	218562291	pnk	Cj0641	-	COG0061G	inorganic polyphosphate/ATP-NAD kinase
+603186..604709	+	507	218562292	recN	Cj0642	-	COG0497L	putative DNA repair protein
+604815..606059	+	414	218562293	cbrR	Cj0643	-	COG3706T	two-component response regulator
+606050..606865	+	271	218562294	-	Cj0644	-	COG0084L	putative TatD-related deoxyribonuclease protein
+606865..607983	+	372	218562295	-	Cj0645	-	COG0741M	putative secreted transglycosylase
+607943..608770	+	275	218562296	-	Cj0646	-	COG0797M	putative lipoprotein
+608776..609264	+	162	218562297	-	Cj0647	-	COG1778R	putative HAD-superfamily hydrolase
+609255..609770	+	171	218562298	-	Cj0648	-	-	hypothetical protein
+609752..610213	+	153	218562299	-	Cj0649	-	COG1934S	putative OstA family protein
+610210..610806	+	198	218562300	engB	Cj0650	-	COG0218R	ribosome biogenesis GTP-binding protein YsxC
+610803..611297	+	164	218562301	-	Cj0651	-	-	putative integral membrane protein
+611298..613103	+	601	218562302	pbpC	Cj0652	-	COG0768M	penicillin-binding protein
+613224..615014	-	596	218562303	-	Cj0653c	-	COG0006E	putative aminopeptidase
+616572..617120	-	182	218562304	-	Cj0659c	-	-	putative periplasmic protein
+617113..618219	-	368	218562305	-	Cj0660c	-	-	putative transmembrane protein
+618206..619081	-	291	218562306	era	Cj0661c	-	COG1159R	GTP-binding protein Era
+619078..620397	-	439	218562307	hslU	Cj0662c	-	COG1220O	ATP-dependent protease ATP-binding subunit HslU
+620394..620936	-	180	218562308	hslV	Cj0663c	-	COG5405O	ATP-dependent protease peptidase subunit
+620936..621379	-	147	218562309	rplI	Cj0664c	-	COG0359J	50S ribosomal protein L9
+621392..622612	-	406	218562310	argG	Cj0665c	-	COG0137E	argininosuccinate synthase
+622768..623013	+	81	218562311	-	Cj0667	-	COG1188J	putative S4 domain protein
+623010..623417	+	135	218562312	-	Cj0668	-	COG0802R	putative ATP/GTP-binding protein
+623410..624138	+	242	218562313	-	Cj0669	-	COG1137R	ABC-transporter ATP-binding protein
+624138..625388	+	416	218562314	rpoN	Cj0670	-	COG1508K	RNA polymerase factor sigma-54
+625552..626976	+	474	218562315	dcuB	Cj0671	-	COG2704R	anaerobic C4-dicarboxylate transporter
+627118..627306	+	62	218562316	-	Cj0672	-	-	putative periplasmic protein
+629020..631065	+	681	218562317	kdpB	Cj0677	-	COG2216P	potassium-transporting ATPase subunit B
+631667..633487	+	606	218562318	kdpD	Cj0679	-	COG2205T	truncated KdpD protein
+633589..635562	-	657	218562319	uvrB	Cj0680c	-	COG0556L	excinuclease ABC subunit B
+635716..635946	+	76	218562320	-	Cj0681	-	-	hypothetical protein
+635936..636178	+	80	218562321	-	Cj0682	-	-	hypothetical protein
+636175..636612	+	145	218562322	-	Cj0683	-	-	putative periplasmic protein
+636594..638447	+	617	218562323	priA	Cj0684	-	COG1198L	primosome assembly protein PriA
+638540..639892	-	450	218562324	cipA	Cj0685c	-	-	invasion protein CipA
+639998..641071	+	357	218562325	ispG	Cj0686	-	COG0821I	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase
+641102..641800	-	232	218562326	flgH	Cj0687c	-	COG2063N	flagellar basal body L-ring protein
+641890..643395	+	501	218562327	pta	Cj0688	-	COG0280C	putative phosphate acetyltransferase
+643409..644599	+	396	218562328	ackA	Cj0689	-	COG0282C	acetate kinase
+644627..648379	-	1250	218562329	-	Cj0690c	-	COG1002V	putative restriction/modification enzyme
+648529..649020	+	163	218562330	-	Cj0691	-	-	hypothetical protein
+649008..649946	-	312	218562331	-	Cj0692c	-	-	hypothetical protein
+649946..650884	-	312	218562332	mraW	Cj0693c	-	COG0275M	S-adenosyl-methyltransferase MraW
+651043..652533	+	496	218562333	-	Cj0694	-	COG0760O	putative periplasmic protein
+652530..653918	+	462	218562334	ftsA	Cj0695	-	COG0849D	cell division protein FtsA
+653934..655046	+	370	218562335	ftsZ	Cj0696	-	COG0206D	cell division protein FtsZ
+655202..656014	+	270	218562336	flgG2	Cj0697	-	COG4786N	flagellar basal-body rod protein
+656043..656834	+	263	218562337	flgG	Cj0698	-	COG4786N	flagellar basal body rod protein FlgG
+656901..658331	-	476	218562338	glnA	Cj0699c	-	COG0174E	glutamine synthetase
+658534..659229	+	231	218562339	-	Cj0700	-	-	hypothetical protein
+659226..660479	+	417	218562340	-	Cj0701	-	COG0826O	putative protease
+660480..660974	+	164	218562341	purE	Cj0702	-	COG0041F	phosphoribosylaminoimidazole carboxylase catalytic subunit
+660984..661520	+	178	218562342	-	Cj0703	-	-	hypothetical protein
+661532..662395	+	287	218562343	glyQ	Cj0704	-	COG0752J	glycyl-tRNA synthetase subunit alpha
+662382..663107	+	241	218562344	-	Cj0705	-	COG0327S	hypothetical protein
+663117..663833	+	238	218562345	-	Cj0706	-	COG1579R	hypothetical protein
+663830..664987	+	385	218562346	kdtA	Cj0707	-	COG1519M	3-deoxy-D-manno-octulosonic-acid transferase
+664968..665720	+	250	218562347	-	Cj0708	-	COG0564J	putative ribosomal pseudouridine synthase
+665788..667125	+	445	218562348	ffh	Cj0709	-	COG0541U	signal recognition particle protein
+667190..667417	+	75	218562349	rpsP	Cj0710	-	COG0228J	30S ribosomal protein S16
+667420..667662	+	80	218562350	-	Cj0711	-	COG1837R	hypothetical protein
+667655..668194	+	179	218562351	rimM	Cj0712	-	COG0806J	putative 16S rRNA processing protein
+668191..668895	+	234	218562352	trmD	Cj0713	-	COG0336J	tRNA (guanine-N(1)-)-methyltransferase
+668906..669262	+	118	218562353	rplS	Cj0714	-	COG0335J	50S ribosomal protein L19
+669395..669808	+	137	218562354	-	Cj0715	-	COG2351R	transthyretin-like periplasmic protein
+669832..671172	+	446	218562355	-	Cj0716	-	COG3200E	putative phospho-2-dehydro-3-deoxyheptonate aldolase
+671169..671498	+	109	218562356	-	Cj0717	-	COG1393P	putative ArsC family protein
+671946..675548	+	1200	218562357	dnaE	Cj0718	-	COG0587L	DNA polymerase III subunit alpha
+675560..676192	-	210	218562358	-	Cj0719c	-	COG0325R	hypothetical protein
+676227..676976	-	249	218562359	flaC	Cj0720c	-	COG1344N	flagellin
+677015..677485	-	156	218562360	-	Cj0721c	-	-	putative integral membrane protein
+677498..678313	-	271	218562361	-	Cj0722c	-	COG2890J	putative DNA methylase
+678310..679497	-	395	218562362	-	Cj0723c	-	COG0501O	putative integral membrane zinc-metalloprotease
+679624..679809	+	61	218562363	-	Cj0724	-	-	hypothetical protein
+679806..680348	-	180	218562364	mogA	Cj0725c	-	COG0521H	molybdenum cofactor biosynthesis protein MogA
+680369..681352	-	327	218562365	corA	Cj0726c	-	COG0598P	magnesium and cobalt transport protein
+681469..682515	+	348	218562366	-	Cj0727	-	COG1840P	putative periplasmic solute-binding protein
+682526..683851	+	441	218562367	-	Cj0728	-	COG4222S	putative periplasmic protein
+683848..684657	+	269	218562368	-	Cj0729	-	COG1524R	putative type I phosphodiesterase/nucleotide pyrophosphatase
+684654..685493	+	279	218562369	-	Cj0730	-	COG4132R	putative ABC transporter permease
+685494..686273	+	259	218562370	-	Cj0731	-	COG1177E	putative ABC transporter permease
+686277..687266	+	329	218562371	-	Cj0732	-	COG3842E	ABC transporter ATP-binding protein
+687263..687901	+	212	218562372	-	Cj0733	-	COG0560E	putative HAD-superfamily hydrolase
+687925..688680	-	251	218562373	hisJ	Cj0734c	-	COG0834ET	histidine-binding protein precursor
+689007..689726	+	239	218562374	-	Cj0735	-	-	putative periplasmic protein
+689656..691584	+	642	218562375	-	Cj0736	-	-	hypothetical protein
+691596..692672	+	358	218562376	-	Cj0737	-	COG3210U	putative hemagglutination activity domain-containing protein
+692726..692890	+	54	218562377	-	Cj0738	-	-	hypothetical protein
+692878..693051	+	57	218562378	-	Cj0739	-	-	hypothetical protein
+693048..693212	+	54	218562379	-	Cj0740	-	-	hypothetical protein
+693191..694117	+	308	218562380	-	Cj0741	-	-	hypothetical protein
+702810..702917	+	35	218562381	-	Cj0747	-	-	hypothetical protein
+703027..703119	+	30	218562382	-	Cj0748	-	-	hypothetical protein
+704442..705125	-	227	218562383	tonB3	Cj0753c	-	COG0810M	TonB transport protein
+705450..707540	+	696	218562384	cfrA	Cj0755	-	COG4771P	ferric enterobactin uptake receptor
+707840..708634	+	264	218562385	hrcA	Cj0757	-	COG1420K	heat-inducible transcription repressor
+708631..709161	+	176	218562386	grpE	Cj0758	-	COG0576O	heat shock protein GrpE
+709183..711054	+	623	218562387	dnaK	Cj0759	-	COG0443O	molecular chaperone DnaK
+711314..712336	+	340	218562388	-	Cj0760	-	COG2220R	hypothetical protein
+712406..712747	+	113	218562389	-	Cj0761	-	COG1917S	hypothetical protein
+712797..713966	-	389	218562390	aspB	Cj0762c	-	COG0436E	aspartate aminotransferase
+714138..714776	-	212	218562391	cysE	Cj0763c	-	COG1045E	serine acetyltransferase
+714777..716612	-	611	218562392	speA	Cj0764c	-	COG1166E	arginine decarboxylase
+716609..717835	-	408	218562393	hisS	Cj0765c	-	COG0124J	histidyl-tRNA synthetase
+717832..718410	-	192	218562394	tmk	Cj0766c	-	COG0125F	thymidylate kinase
+718401..718877	-	158	218562395	coaD	Cj0767c	-	COG0669H	phosphopantetheine adenylyltransferase
+718917..719480	-	187	218562396	-	Cj0768c	-	COG0163H	3-octaprenyl-4-hydroxybenzoate carboxy-lyase
+719477..720139	-	220	218562397	flgA	Cj0769c	-	COG1261NO	flagellar basal body P-ring biosynthesis protein FlgA
+720223..720999	-	258	218562398	-	Cj0770c	-	COG1464P	putative NLPA family lipoprotein
+721009..721779	-	256	218562399	-	Cj0771c	-	COG1464P	putative NLPA family lipoprotein
+721828..722601	-	257	218562400	-	Cj0772c	-	COG1464P	putative NLPA family lipoprotein
+722791..723702	-	303	218562401	-	Cj0773c	-	COG2011P	putative binding-protein dependent transport system permease
+723699..724709	-	336	218562402	-	Cj0774c	-	COG1135P	ABC transporter ATP-binding protein
+724714..727326	-	870	218562403	valS	Cj0775c	-	COG0525J	valyl-tRNA synthetase
+727349..728371	-	340	218562404	-	Cj0776c	-	-	putative periplasmic protein
+728500..730530	+	676	218562405	-	Cj0777	-	COG0210L	putative ATP-dependent DNA helicase
+730569..731306	+	245	218562406	peb2	Cj0778	-	COG4588R	major antigenic peptide PEB2
+731405..731932	+	175	218562407	tpx	Cj0779	-	COG2077O	thiol peroxidase
+732179..734953	+	924	218562408	napA	Cj0780	-	COG0243C	nitrate reductase catalytic subunit
+734971..735711	+	246	218562409	napG	Cj0781	-	COG0437C	quinol dehydrogenase periplasmic component
+735708..736490	+	260	218562410	napH	Cj0782	-	COG0348C	quinol dehydrogenase membrane component
+736487..737011	+	174	218562411	napB	Cj0783	-	COG3043C	periplasmic nitrate reductase small subunit
+737016..737930	+	304	218562412	napL	Cj0784	-	-	putative periplasmic protein
+737923..738261	+	112	218562413	napD	Cj0785	-	COG3062P	NapD protein
+738274..738447	+	57	218562414	-	Cj0786	-	-	hypothetical protein
+738526..738774	+	82	218562415	-	Cj0787	-	-	hypothetical protein
+738771..739262	+	163	218562416	-	Cj0788	-	-	hypothetical protein
+739231..740349	+	372	218562417	cca	Cj0789	-	COG0617J	putative multifunctional Cca protein
+740346..741170	+	274	218562418	purU	Cj0790	-	COG0788F	formyltetrahydrofolate deformylase
+741167..742441	-	424	218562419	-	Cj0791c	-	COG0520E	putative aminotransferase
+742477..743355	+	292	218562420	-	Cj0792	-	-	hypothetical protein
+743359..744378	+	339	218562421	flgS	Cj0793	-	COG0642T	signal transduction histidine kinase
+744495..745775	+	426	218562422	-	Cj0794	-	-	hypothetical protein
+745833..747260	-	475	218562423	murF	Cj0795c	-	COG0770M	UDP-N-acetylmuramoyl-tripeptide D-alanyl-D-alanine ligase
+747261..747980	-	239	218562424	-	Cj0796c	-	COG0596R	putative hydrolase
+747982..748197	-	71	218562425	-	Cj0797c	-	-	hypothetical protein
+748257..749297	-	346	218562426	ddl	Cj0798c	-	COG1181M	D-alanyl-alanine synthetase A
+749307..749858	-	183	218562427	ruvA	Cj0799c	-	COG0632L	Holliday junction DNA helicase RuvA
+749834..751693	-	619	218562428	-	Cj0800c	-	-	putative ATPase
+751797..753248	+	483	218562429	-	Cj0801	-	COG0728R	putative integral membrane protein
+753248..754636	+	462	218562430	cysS	Cj0802	-	COG0215J	cysteinyl-tRNA synthetase
+754629..756371	+	580	218562431	msbA	Cj0803	-	COG1132V	lipid export ABC transport protein
+756403..757461	+	352	218562432	pyrD	Cj0804	-	COG0167F	dihydroorotate dehydrogenase 2
+757458..758708	+	416	218562433	-	Cj0805	-	COG0612R	putative zinc protease
+758701..759597	+	298	218562434	dapA	Cj0806	-	COG0329EM	dihydrodipicolinate synthase
+759597..760376	+	259	218562435	-	Cj0807	-	COG1028IQR	7-alpha-hydroxysteroid dehydrogenase
+760417..760722	-	101	218562436	-	Cj0808c	-	-	hypothetical protein
+760734..761330	-	198	218562437	-	Cj0809c	-	COG0491R	putative hydrolase
+761404..762144	+	246	218562438	nadE	Cj0810	-	COG0171H	NAD synthetase
+762148..763074	+	308	218562439	lpxK	Cj0811	-	COG1663M	tetraacyldisaccharide 4'-kinase
+763071..764483	+	470	218562440	thrC	Cj0812	-	COG0498E	threonine synthase
+764480..765199	+	239	218562441	kdsB	Cj0813	-	COG1212M	3-deoxy-manno-octulosonate cytidylyltransferase
+765304..766059	+	251	218562442	-	Cj0814	-	-	hypothetical protein
+766075..766419	+	114	218562443	-	Cj0815	-	-	hypothetical protein
+766427..766597	+	56	218562444	-	Cj0816	-	-	hypothetical protein
+766692..767462	+	256	218562445	glnH	Cj0817	-	COG0834ET	putative glutamine binding periplasmic protein
+767555..767782	+	75	218562446	-	Cj0818	-	-	putative lipoprotein
+767808..768032	+	74	218562447	-	Cj0819	-	-	hypothetical protein
+768029..768763	-	244	218562448	fliP	Cj0820c	-	COG1338NU	flagellar biosynthesis protein FliP
+768906..770195	+	429	218562449	glmU	Cj0821	-	COG1207M	bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase
+770192..771346	+	384	218562450	dfp	Cj0822	-	COG0452H	bifunctional phosphopantothenoylcysteine decarboxylase/phosphopantothenate synthase
+771343..771960	+	205	218562451	-	Cj0823	-	-	hypothetical protein
+771964..772632	+	222	218562452	uppS	Cj0824	-	COG0020I	undecaprenyl diphosphate synthase
+772629..773405	+	258	218562453	-	Cj0825	-	COG1989NOU	putative processing peptidase
+773405..774430	+	341	218562454	-	Cj0826	-	COG0795R	putative integral membrane protein
+774427..775152	+	241	218562455	truA	Cj0827	-	COG0101J	tRNA pseudouridine synthase A
+775149..776360	-	403	218562456	ilvA	Cj0828c	-	COG1171E	threonine dehydratase
+776360..776773	-	137	218562457	-	Cj0829c	-	COG1832R	putative CoA binding domain containing protein
+776892..777308	+	138	218562458	-	Cj0830	-	COG3399S	putative integral membrane protein
+777295..778368	-	357	218562459	trmA	Cj0831c	-	COG2265J	tRNA (uracil-5-)-methyltransferase
+778365..780098	-	577	218562460	-	Cj0832c	-	COG1757C	putative Na+/H+ antiporter family protein
+780095..780844	-	249	218562461	-	Cj0833c	-	COG4221R	putative oxidoreductase
+780841..782079	-	412	218562462	-	Cj0834c	-	COG0666R	ankyrin repeat-containing putative periplasmic protein
+782129..784675	-	848	218562463	acnB	Cj0835c	-	COG1049C	bifunctional aconitate hydratase 2/2-methylisocitrate dehydratase
+784730..785182	+	150	218562464	ogt	Cj0836	-	COG0350L	methylated-DNA--protein-cysteine methyltransferase
+785174..786115	-	313	218562465	-	Cj0837c	-	-	hypothetical protein
+786119..788005	-	628	218562466	metG	Cj0838c	-	COG0143J	methionyl-tRNA synthetase
+788015..788212	-	65	218562467	-	Cj0839c	-	-	hypothetical protein
+788205..789047	-	280	218562468	fbp	Cj0840c	-	COG0158G	fructose-1,6-bisphosphatase
+789049..789540	-	163	218562469	mobB	Cj0841c	-	COG1763H	putative molybdopterin-guanine dinucleotide biosynthesis protein
+789636..790121	+	161	218562470	-	Cj0842	-	-	putative lipoprotein
+790018..791643	-	541	218562471	-	Cj0843c	-	COG0741M	putative secreted transglycosylase
+791640..791921	-	93	218562472	-	Cj0844c	-	-	putative integral membrane protein
+791924..793219	-	431	218562473	gltX	Cj0845c	-	COG0008J	glutamylglutaminyl-tRNA synthetase
+793305..794429	+	374	218562474	-	Cj0846	-	COG1408R	putative metallophosphoesterase
+794426..795226	+	266	218562475	psd	Cj0847	-	COG0688I	phosphatidylserine decarboxylase
+795223..795504	-	93	218562476	-	Cj0848c	-	COG2257S	hypothetical protein
+795501..797660	-	719	218562477	-	Cj0849c	-	-	hypothetical protein
+797653..798840	-	395	218562478	-	Cj0850c	-	-	putative MFS transport protein
+798818..799321	-	167	218562479	-	Cj0851c	-	-	putative integral membrane protein
+799321..799650	-	109	218562480	-	Cj0852c	-	COG5336S	putative integral membrane protein
+799647..800921	-	424	218562481	hemL	Cj0853c	-	COG0001H	glutamate-1-semialdehyde aminotransferase
+800918..801265	-	115	218562482	-	Cj0854c	-	-	putative periplasmic protein
+801345..802193	+	282	218562483	folD	Cj0855	-	COG0190H	bifunctional 5,10-methylene-tetrahydrofolate dehydrogenase/ 5,10-methylene-tetrahydrofolate cyclohydrolase
+802203..803051	+	282	218562484	lepP	Cj0856	-	COG0681U	signal peptidase I
+803073..804233	-	386	218562485	moeA	Cj0857c	-	COG0303H	putative molybdopterin biosynthesis protein
+804230..805486	-	418	218562486	murA	Cj0858c	-	COG0766M	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+805552..805980	-	142	218562487	-	Cj0859c	-	-	hypothetical protein
+806075..806947	+	290	218562488	-	Cj0860	-	-	putative integral membrane protein
+806934..807500	-	188	218562489	pabA	Cj0861c	-	COG0512EH	para-aminobenzoate synthase glutamine amidotransferase component II
+807497..809281	-	594	218562490	pabB	Cj0862c	-	COG0147EH	para-aminobenzoate synthase component I
+809271..810335	-	354	218562491	xerD	Cj0863c	-	COG4974L	DNA recombinase
+810963..811322	+	119	218562492	-	Cj0864	-	-	putative periplasmic protein
+811319..812119	+	266	218562493	dsbB	Cj0865	-	COG1495O	putative disulfide oxidoreductase
+813675..814316	+	213	218562494	dsbA	Cj0872	-	COG1651O	putative protein disulphide isomerase
+814351..814563	-	70	218562495	-	Cj0873c	-	COG3258C	hypothetical protein
+814539..815099	-	186	218562496	-	Cj0874c	-	COG3258C	putative cytochrome C
+815050..815337	-	95	218562497	-	Cj0876c	-	-	putative periplasmic protein
+815432..815524	-	30	218562498	-	Cj0877c	-	-	hypothetical protein
+815545..815691	+	48	218562499	-	Cj0878	-	-	hypothetical protein
+815669..816301	-	210	218562500	-	Cj0879c	-	-	putative periplasmic protein
+816298..816540	-	80	218562501	-	Cj0880c	-	-	hypothetical protein
+816524..817570	-	348	218562502	-	Cj0881c	-	COG2404R	hypothetical protein
+817579..819753	-	724	218562503	flhA	Cj0882c	-	COG1298NU	flagellar biosynthesis protein FlhA
+819740..820150	-	136	218562504	-	Cj0883c	-	COG1959K	putative transcriptional regulator
+820325..820597	+	90	218562505	rpsO	Cj0884	-	COG0184J	30S ribosomal protein S15
+820683..823523	-	946	218562506	ftsK	Cj0886c	-	COG1674D	putative cell division protein
+823633..825885	-	750	218562507	flgL	Cj0887c	-	COG1344N	lagellar hook-associated protein FlgL
+826268..828199	-	643	218562508	-	Cj0888c	-	COG0488R	ABC transporter ATP-binding protein
+828203..829492	-	429	218562509	-	Cj0889c	-	COG0642T	putative sensory trasnduction histidine kinase
+829486..830148	-	220	218562510	-	Cj0890c	-	COG0745TK	putative sensory transduction transcriptional regulator
+830135..831718	-	527	218562511	serA	Cj0891c	-	COG0111HE	D-3-phosphoglycerate dehydrogenase
+831715..832203	-	162	218562512	-	Cj0892c	-	-	putative periplasmic protein
+832203..833873	-	556	218562513	rpsA	Cj0893c	-	COG0539J	30S ribosomal protein S1
+834005..834838	-	277	218562514	ispH	Cj0894c	-	COG0761IM	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+834828..836114	-	428	218562515	aroA	Cj0895c	-	COG0128E	3-phosphoshikimate 1-carboxyvinyltransferase
+836111..838432	-	773	218562516	pheT	Cj0896c	-	COG0072J	phenylalanyl-tRNA synthetase subunit beta
+838429..839421	-	330	218562517	pheS	Cj0897c	-	COG0016J	phenylalanyl-tRNA synthetase subunit alpha
+839544..839909	+	121	218562518	-	Cj0898	-	COG0537FGR	putative histidine triad (HIT) family protein
+839939..840508	-	189	218562519	thiJ	Cj0899c	-	COG0693R	4-methyl-5(beta-hydroxyethyl)-thiazole monophosphate synthesis protein
+840501..840680	-	59	218562520	-	Cj0900c	-	-	hypothetical protein
+840763..841506	+	247	218562521	-	Cj0901	-	COG0765E	putative amino acid ABC tansporter permease
+841499..842227	+	242	218562522	glnQ	Cj0902	-	COG1126E	putative glutamine transport ATP-binding protein
+842255..843721	-	488	218562523	-	Cj0903c	-	COG1115E	putative amino-acid transport protein
+843825..844292	-	155	218562524	-	Cj0904c	-	COG0219J	putative RNA methylase
+844295..845281	-	328	218562525	alr	Cj0905c	-	COG0787M	alanine racemase
+845282..846259	-	325	218562526	-	Cj0906c	-	COG3034S	putative periplasmic protein
+846415..846885	+	156	218562527	-	Cj0908	-	-	putative periplasmic protein
+846971..847390	+	139	218562528	-	Cj0909	-	COG2847S	putative periplasmic protein
+847394..847846	+	150	218562529	-	Cj0910	-	-	putative periplasmic protein
+847843..848403	+	186	218562530	-	Cj0911	-	COG1999R	putative periplasmic protein
+848410..849309	-	299	218562531	cysM	Cj0912c	-	COG0031E	cysteine synthase
+849436..849732	-	98	218562532	hupB	Cj0913c	-	COG0776L	DNA-binding protein HU
+849834..851666	-	610	218562533	ciaB	Cj0914c	-	-	CiaB protein
+851728..852141	+	137	218562534	-	Cj0915	-	COG1607I	putative hydrolase
+852181..852378	-	65	218562535	-	Cj0916c	-	COG2879S	hypothetical protein
+852359..854470	-	703	218562536	cstA	Cj0917c	-	COG1966T	putative integral membrane protein
+854637..855566	-	309	218562537	prsA	Cj0918c	-	COG0462FE	ribose-phosphate pyrophosphokinase
+855674..856333	-	219	218562538	-	Cj0919c	-	COG0765E	putative ABC-type amino-acid transporter permease
+856344..857096	-	250	218562539	-	Cj0920c	-	COG0765E	putative ABC-type amino-acid transporter permease
+857098..857877	-	259	218562540	peb1A	Cj0921c	-	COG0834ET	bifunctional adhesin/ABC transporter aspartate/glutamate-binding protein
+857899..858627	-	242	218562541	pebC	Cj0922c	-	COG1126E	amino-acid ABC transporter ATP-binding protein
+858763..859551	-	262	218562542	cheR	Cj0923c	-	COG1352NT	putative MCP protein methyltransferase
+859567..860121	-	184	218562543	cheB'	Cj0924c	-	COG2201NT	putative MCP protein-glutamate methylesterase
+860287..860724	+	145	218562544	rpiB	Cj0925	-	COG0698G	ribose 5-phosphate isomerase
+860724..861056	+	110	218562545	-	Cj0926	-	-	hypothetical protein
+861053..861601	+	182	218562546	apt	Cj0927	-	COG0503F	adenine phosphoribosyltransferase
+861620..862216	+	198	218562547	-	Cj0928	-	COG0586S	putative integral membrane protein
+862213..863664	+	483	218562548	pepA	Cj0929	-	COG0260E	leucyl aminopeptidase
+863661..864764	+	367	218562549	-	Cj0930	-	COG0012J	GTP-dependent nucleic acid-binding protein EngD
+864786..866168	-	460	218562550	argH	Cj0931c	-	COG0165E	argininosuccinate lyase
+866178..867752	-	524	218562551	pckA	Cj0932c	-	COG1866C	phosphoenolpyruvate carboxykinase
+867765..869564	-	599	218562552	pycB	Cj0933c	-	COG5016C	putative pyruvate carboxylase B subunit
+869596..870936	-	446	218562553	-	Cj0934c	-	COG0733R	putative sodium:amino-acid symporter family protein
+870949..872283	-	444	218562554	-	Cj0935c	-	COG0733R	putative sodium:amino-acid symporter family protein
+872516..872854	+	112	218562555	atpE	Cj0936	-	-	F0F1 ATP synthase subunit C
+873171..874082	+	303	218562556	-	Cj0937	-	COG0679R	putative integral membrane protein
+874090..877602	-	1170	218562557	aas	Cj0938c	-	COG0318IQ	2-acyl-glycerophospho-ethanolamine acyltransferase
+877647..878027	-	126	218562558	-	Cj0939c	-	-	hypothetical protein
+878828..879613	-	261	218562559	glnP	Cj0940c	-	COG0765E	putative glutamine transport system permease
+879636..880841	-	401	218562560	-	Cj0941c	-	COG4591M	putative permease
+880838..883426	-	862	218562561	secA	Cj0942c	-	COG0653U	preprotein translocase subunit SecA
+883526..884035	+	169	218562562	lolA	Cj0943	-	COG2834M	outer-membrane lipoprotein carrier protein
+884032..884766	-	244	218562563	-	Cj0944c	-	-	putative periplasmic protein
+884776..886119	-	447	218562564	-	Cj0945c	-	COG0507L	putative helicase
+886168..887514	+	448	218562565	-	Cj0946	-	COG0791M	putative lipoprotein
+887526..888398	-	290	218562566	-	Cj0947c	-	COG0388R	putative carbon-nitrogen hydrolase
+888395..889282	-	295	218562567	-	Cj0948c	-	COG0053P	putative cation efflux family protein
+889279..890256	-	325	218562568	-	Cj0949c	-	COG2957E	putative peptidyl-arginine deiminase family protein
+890355..890789	-	144	218562569	-	Cj0950c	-	COG3187O	putative lipoprotein
+890799..891473	-	224	218562570	-	Cj0951c	-	COG0840NT	putative MCP-domain signal transduction protein
+891663..892382	-	239	218562571	-	Cj0952c	-	-	putative HAMP containing membrane protein
+892478..894010	-	510	218562572	purH	Cj0953c	-	COG0138F	bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase
+894013..894783	-	256	218562573	-	Cj0954c	-	COG1076O	putative DnaJ-like protein
+894780..896966	-	728	218562574	purL	Cj0955c	-	COG0046F	phosphoribosylformylglycinamidine synthase II
+896977..898305	-	442	218562575	trmE	Cj0956c	-	COG0486R	tRNA modification GTPase TrmE
+898298..899116	-	272	218562576	-	Cj0957c	-	-	hypothetical protein
+899120..900706	-	528	218562577	-	Cj0958c	-	COG0706U	putative inner membrane protein translocase component YidC
+900703..901044	-	113	218562578	-	Cj0959c	-	COG0759S	hypothetical protein
+901041..901367	-	108	218562579	rnpA	Cj0960c	-	COG0594J	ribonuclease P protein component
+901364..901498	-	44	218562580	rpmH	Cj0961c	-	-	50S ribosomal protein L34
+901629..902108	+	159	218562581	-	Cj0962	-	COG0456R	putative acetyltransferase
+902105..902713	+	202	218562582	-	Cj0963	-	COG1573L	hypothetical protein
+902710..903900	+	396	218562583	-	Cj0964	-	-	putative periplasmic protein
+903892..904266	-	124	218562584	-	Cj0965c	-	COG0824R	putative acyl-CoA thioester hydrolase
+904409..906697	+	762	218562585	-	Cj0967	-	-	putative periplasmic protein
+907408..907710	+	100	218562586	-	Cj0970	-	-	hypothetical protein
+907713..908105	+	130	218562587	-	Cj0971	-	-	hypothetical protein
+908107..908430	+	107	218562588	-	Cj0972	-	-	hypothetical protein
+908554..908664	+	36	218562589	-	Cj0973	-	-	hypothetical protein
+908693..908833	+	46	218562590	-	Cj0974	-	-	hypothetical protein
+908891..910615	+	574	218562591	-	Cj0975	-	COG2831U	putative outer-membrane protein
+910711..911601	+	296	218562592	-	Cj0976	-	COG2227H	putative methyltransferase
+911674..912252	+	192	218562593	-	Cj0977	-	COG2050Q	hypothetical protein
+912253..912426	-	57	218562594	-	Cj0978c	-	-	putative lipoprotein
+912435..912962	-	175	218562595	-	Cj0979c	-	COG1525L	putative secreted nuclease
+913030..914298	+	422	218562596	-	Cj0980	-	COG2195E	putative peptidase
+914281..915528	-	415	218562597	cjaB	Cj0981c	-	COG2814G	putative MFS transport protein
+915568..916407	-	279	218562598	cjaA	Cj0982c	-	COG0834ET	putative amino-acid transporter periplasmic solute-binding protein
+916626..917744	+	372	218562599	-	Cj0983	-	-	putative lipoprotein
+917836..918576	+	246	218562600	-	Cj0984	-	COG3022S	hypothetical protein
+918580..919731	-	383	218562601	hipO	Cj0985c	-	COG1473R	hippurate hydrolase
+919733..919921	-	62	218562602	-	Cj0986c	-	-	putative integral membrane protein
+919988..920953	-	321	218562603	-	Cj0987c	-	COG2807P	putative MFS transport protein
+920967..921203	-	78	218562604	-	Cj0988c	-	-	hypothetical protein
+921188..921394	+	68	218562605	-	Cj0989	-	-	hypothetical protein
+921397..922158	-	253	218562606	-	Cj0990c	-	-	hypothetical protein
+922155..923420	-	421	218562607	-	Cj0991c	-	COG0247C	putative oxidoreductase ferredoxin-type electron transport protein
+923422..924777	-	451	218562608	hemN	Cj0992c	-	COG0635H	coproporphyrinogen III oxidase
+924764..925255	-	163	218562609	-	Cj0993c	-	-	hypothetical protein
+925252..926172	-	306	218562610	argF	Cj0994c	-	COG0078E	ornithine carbamoyltransferase
+926169..927152	-	327	218562611	hemB	Cj0995c	-	COG0113H	delta-aminolevulinic acid dehydratase
+927210..927770	+	186	218562612	ribA	Cj0996	-	COG0807H	GTP cyclohydrolase II
+927771..928337	+	188	218562613	-	Cj0997	-	COG0357M	putative methyltransferase
+928353..928925	-	190	218562614	-	Cj0998c	-	-	putative periplasmic protein
+929020..930117	-	365	218562615	-	Cj0999c	-	COG2855S	putative integral membrane protein
+930230..931111	+	293	218562616	-	Cj1000	-	COG0583K	putative transcriptional regulator
+931191..933059	+	622	218562617	rpoD	Cj1001	-	COG0568K	RNA polymerase sigma factor RpoD
+933075..933587	-	170	218562618	-	Cj1002c	-	COG2062T	putative phosphoglycerate/bisphosphoglycerate mutase
+933584..934102	-	172	218562619	-	Cj1003c	-	COG0705R	putative integral membrane protein
+934201..934617	+	138	218562620	-	Cj1004	-	-	putative periplasmic protein
+934626..936242	-	538	218562621	-	Cj1005c	-	COG0465O	putative membrane bound ATPase
+936246..937496	-	416	218562622	-	Cj1006c	-	COG0621J	putative MiaB-like tRNA modifying enzyme
+937493..939064	-	523	218562623	-	Cj1007c	-	COG0668M	putative mechanosensitive ion channel family protein
+939061..940116	-	351	218562624	aroB	Cj1008c	-	COG0337E	3-dehydroquinate synthase
+940162..941562	-	466	218562625	-	Cj1009c	-	COG3400S	hypothetical protein
+941592..942713	+	373	218562626	tgt	Cj1010	-	COG0343J	queuine tRNA-ribosyltransferase
+942715..943482	+	255	218562627	-	Cj1011	-	COG0598P	putative CorA-like Mg2+ transporter protein
+943614..944063	-	149	218562628	-	Cj1012c	-	-	hypothetical protein
+944080..947325	-	1081	218562629	-	Cj1013c	-	COG0755O	putative cytochrome C biogenesis protein
+947343..948038	-	231	218562630	livF	Cj1014c	-	COG0410E	branched-chain amino-acid ABC transporter ATP-binding protein
+948025..948795	-	256	218562631	livG	Cj1015c	-	COG0411E	branched-chain amino-acid ABC transporter ATP-binding protein
+948792..949844	-	350	218562632	livM	Cj1016c	-	COG4177E	branched-chain amino-acid ABC transporter permease
+949844..950740	-	298	218562633	livH	Cj1017c	-	COG0559E	branched-chain amino-acid ABC transporter permease
+950759..951868	-	369	218562634	livK	Cj1018c	-	COG0683E	branched-chain amino-acid ABC transporter periplasmic binding protein
+951890..953005	-	371	218562635	livJ	Cj1019c	-	COG0683E	branched-chain amino-acid ABC transporter periplasmic binding protein
+953036..953470	-	144	218562636	-	Cj1020c	-	COG2863C	putative cytochrome C
+953479..953670	-	63	218562637	-	Cj1021c	-	-	putative periplasmic protein
+953723..954229	-	168	218562638	-	Cj1022c	-	COG2862S	putative integral membrane protein
+954238..955269	-	343	218562639	asd	Cj1023c	-	COG0136E	aspartate-semialdehyde dehydrogenase
+955269..956570	-	433	218562640	flgR	Cj1024c	-	COG2204T	sigma-54 associated transcriptional activator
+956627..957076	-	149	218562641	-	Cj1025c	-	-	hypothetical protein
+957052..957567	-	171	218562642	-	Cj1026c	-	COG3018S	putative lipoprotein
+957631..960222	-	863	218562643	gyrA	Cj1027c	-	COG0188L	DNA gyrase subunit A
+960263..960838	-	191	218562644	-	Cj1028c	-	COG1040R	putative purine/pyrimidine phosphoribosyltransferase
+960835..961479	-	214	218562645	mapA	Cj1029c	-	COG2834M	putative liproprotein
+961556..963352	-	598	218562646	lepA	Cj1030c	-	COG0481M	GTP-binding protein LepA
+963479..964753	+	424	218562647	cmeD	Cj1031	-	COG1538MU	multidrug efflux system outer membrane protein
+964750..965490	+	246	218562648	cmeE	Cj1032	-	COG0845M	mutlidrug efflux system membrane fusion protein
+965493..968510	+	1005	218562649	cmeF	Cj1033	-	COG0841V	multidrug efflux system membrane protein
+968534..969340	-	268	218562650	-	Cj1034c	-	COG0484O	adenylosuccinate lyase
+969341..970060	-	239	218562651	-	Cj1035c	-	COG2935O	arginyl-tRNA-protein transferase
+970060..970311	-	83	218562652	-	Cj1036c	-	-	hypothetical protein
+970315..971760	-	481	218562653	pycA	Cj1037c	-	COG4770I	acetyl-CoA carboxylase subunit A
+971900..973063	+	387	218562654	-	Cj1038	-	COG0772D	putative cell division/peptidoglycan biosynthesis protein
+973060..974088	+	342	218562655	murG	Cj1039	-	COG0707M	undecaprenyldiphospho-muramoylpentapeptide beta-N- acetylglucosaminyltransferase
+974059..975222	-	387	218562656	-	Cj1040c	-	COG2807P	putative MFS transport protein
+975230..976081	-	283	218562657	-	Cj1041c	-	-	putative periplasmic ATP/GTP-binding protein
+976144..977034	-	296	218562658	-	Cj1042c	-	COG2207K	putative transcriptional regulatory protein
+977031..977636	-	201	218562659	-	Cj1043c	-	COG0352H	putative thiamine-phosphate pyrophosphorylase
+977626..978771	-	381	218562660	thiH	Cj1044c	-	COG1060HR	thiamine biosynthesis protein ThiH
+978774..979550	-	258	218562661	thiG	Cj1045c	-	COG2022H	thiazole synthase
+979553..980356	-	267	218562662	moeB	Cj1046c	-	COG1179H	thiamine biosynthesis protein ThiF
+980353..980544	-	63	218562663	thiS	Cj1047c	-	COG2104H	putative thiamine biosynthesis protein
+980554..981651	-	365	218562664	dapE	Cj1048c	-	COG0624E	succinyl-diaminopimelate desuccinylase
+981655..982254	-	199	218562665	-	Cj1049c	-	COG1280E	putative LysE family transporter protein
+982247..982948	-	233	218562666	npdA	Cj1050c	-	COG0846K	NAD-dependent deacetylase
+982991..987010	-	1339	218562667	cjeI	Cj1051c	-	COG0286V	restriction modification enzyme
+987019..989229	-	736	218562668	mutS	Cj1052c	-	COG1193L	recombination and DNA strand exchange inhibitor protein
+989219..989569	-	116	218562669	-	Cj1053c	-	-	putative integral membrane protein
+989562..990860	-	432	218562670	murC	Cj1054c	-	COG0773M	UDP-N-acetylmuramate--L-alanine ligase
+990924..992897	-	657	218562671	-	Cj1055c	-	COG1368M	putative sulfatase family protein
+992909..993685	-	258	218562672	-	Cj1056c	-	COG0388R	putative carbon-nitrogen hydrolase family protein
+993678..993851	-	57	218562673	-	Cj1057c	-	-	putative coiled-coil protein
+993848..995305	-	485	218562674	guaB	Cj1058c	-	COG0516F	inosine 5'-monophosphate dehydrogenase
+995315..996676	-	453	218562675	gatA	Cj1059c	-	COG0154J	aspartyl/glutamyl-tRNA amidotransferase subunit A
+996673..996783	-	36	218562676	-	Cj1060c	-	-	hypothetical protein
+996777..999530	-	917	218562677	ileS	Cj1061c	-	COG0060J	isoleucyl-tRNA synthetase
+999629..1000717	+	362	218562678	-	Cj1062	-	COG1546R	putative CinA-like protein
+1000729..1001154	+	141	218562679	-	Cj1063	-	COG1246E	putative acetyltransferase
+1001837..1002442	+	201	218562680	rdxA	Cj1066	-	COG0778C	nitroreductase
+1002567..1003103	+	178	218562681	pgsA	Cj1067	-	COG0558I	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+1003100..1004206	+	368	218562682	-	Cj1068	-	COG0750M	putative peptidase M50 family protein
+1004199..1005065	+	288	218562683	-	Cj1069	-	COG2990S	hypothetical protein
+1005152..1005529	+	125	218562684	rpsF	Cj1070	-	COG0360J	30S ribosomal protein S6
+1005538..1006089	+	183	218562685	ssb	Cj1071	-	COG0629L	single-stranded DNA-binding protein
+1006100..1006360	+	86	218562686	rpsR	Cj1072	-	COG0238J	30S ribosomal protein S18
+1006421..1008796	-	791	218562687	lon	Cj1073c	-	COG0466O	ATP-dependent protease La
+1008813..1009460	-	215	218562688	-	Cj1074c	-	COG4105R	putative lipoprotein
+1009621..1010010	+	129	218562689	-	Cj1075	-	COG1699S	flagellar assembly protein FliW
+1010010..1010741	+	243	218562690	proC	Cj1076	-	COG0345E	pyrroline-5-carboxylate reductase
+1010738..1011040	+	100	218562691	ctsT	Cj1077	-	-	putative periplasmic protein
+1011037..1011699	+	220	218562692	-	Cj1078	-	-	putative periplasmic protein
+1011696..1012148	+	150	218562693	-	Cj1079	-	-	putative periplasmic protein
+1012145..1012774	-	209	218562694	hemD	Cj1080c	-	COG1587H	uroporphyrinogen-III synthase
+1012752..1013384	-	210	218562695	thiE	Cj1081c	-	COG0352H	thiamin-phosphate pyrophosphorylase
+1013374..1014186	-	270	218562696	thiD	Cj1082c	-	COG0351H	phosphomethylpyrimidine kinase
+1014183..1014869	-	228	218562697	-	Cj1083c	-	COG2231L	putative nuclease
+1014866..1015627	-	253	218562698	-	Cj1084c	-	COG2607R	putative ATP/GTP-binding protein
+1015629..1018565	-	978	218562699	mfd	Cj1085c	-	COG1197LK	transcription-repair coupling factor
+1018565..1018960	-	131	218562700	-	Cj1086c	-	COG1664M	hypothetical protein
+1018897..1019799	-	300	218562701	-	Cj1087c	-	COG0739M	putative peptidase
+1019786..1020970	-	394	218562702	folC	Cj1088c	-	COG0285H	folylpolyglutamate synthase/dihydrofolate synthase
+1020936..1022333	-	465	218562703	-	Cj1089c	-	-	hypothetical protein
+1022317..1022829	-	170	218562704	-	Cj1090c	-	-	putative lipoprotein
+1022826..1025255	-	809	218562705	leuS	Cj1091c	-	COG0495J	leucyl-tRNA synthetase
+1025265..1026236	-	323	218562706	secF	Cj1092c	-	COG0341U	preprotein translocase subunit SecF
+1026236..1027816	-	526	218562707	secD	Cj1093c	-	COG0342U	preprotein translocase subunit SecD
+1027809..1028081	-	90	218562708	yajC	Cj1094c	-	COG1862U	preprotein translocase subunit YajC
+1028054..1029379	+	441	218562709	-	Cj1095	-	COG0815M	apolipoprotein N-acyltransferase
+1029616..1030812	-	398	218562710	metK	Cj1096c	-	COG0192H	S-adenosylmethionine synthetase
+1030953..1032176	+	407	218562711	-	Cj1097	-	COG3633E	serine/threonine transporter SstT
+1032186..1033073	+	295	218562712	pyrB	Cj1098	-	COG0540F	aspartate carbamoyltransferase catalytic subunit
+1033077..1034798	+	573	218562713	-	Cj1099	-	COG1164E	peptidase
+1034792..1035229	+	145	218562714	-	Cj1100	-	-	hypothetical protein
+1035226..1037301	+	691	218562715	-	Cj1101	-	COG0210L	ATP-dependent DNA helicase
+1037298..1038116	+	272	218562716	truB	Cj1102	-	COG0130J	tRNA pseudouridine synthase B
+1038110..1038337	+	75	218562717	csrA	Cj1103	-	COG1551T	carbon storage regulator
+1038334..1039101	+	255	218562718	-	Cj1104	-	COG1947I	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+1039098..1039550	+	150	218562719	smpB	Cj1105	-	COG0691O	SsrA-binding protein
+1039561..1040163	+	200	218562720	-	Cj1106	-	COG0526OC	putative periplasmic thioredoxin
+1040163..1040453	+	96	218562721	clpS	Cj1107	-	COG2127S	ATP-dependent Clp protease adaptor protein
+1040450..1042579	+	709	218562722	clpA	Cj1108	-	COG0542O	ATP-dependent Clp protease ATP-binding subunit
+1042554..1043201	+	215	218562723	aat	Cj1109	-	COG2360O	leucyl/phenylalanyl-tRNA--protein transferase
+1043223..1044512	-	429	218562724	-	Cj1110c	-	COG0840NT	putative MCP-type signal transduction protein
+1044593..1045219	-	208	218562725	-	Cj1111c	-	COG2095U	putative MarC family integral membrane protein
+1045234..1045593	-	119	218562726	-	Cj1112c	-	COG0229O	methionine sulfoxide reductase B
+1045683..1046480	+	265	218562727	-	Cj1113	-	COG2833S	hypothetical protein
+1046471..1047199	-	242	218562728	pssA	Cj1114c	-	COG1183I	CDP-diacylglycerol--serine O-phosphatidyltransferase
+1047209..1047826	-	205	218562729	-	Cj1115c	-	COG0688I	putative phosphatidylserine decarboxylase-related protein
+1047823..1049760	-	645	218562730	ftsH	Cj1116c	-	COG0465O	membrane bound zinc metallopeptidase
+1049764..1050609	-	281	218562731	prmA	Cj1117c	-	COG2264J	ribosomal protein L11 methyltransferase
+1050632..1051024	-	130	218562732	cheY	Cj1118c	-	COG3706T	chemotaxis regulatory protein
+1051137..1052030	-	297	218562733	pglG	Cj1119c	-	-	putative integral membrane protein
+1052030..1053802	-	590	218562734	pglF	Cj1120c	-	COG1086MG	UDP-GlcNAc C4,6 dehydratase
+1053804..1054964	-	386	218562735	pglE	Cj1121c	-	COG0399M	UDP-4-keto-6-deoxy-GlcNAc C4 aminotransferase
+1055060..1055713	-	217	218562736	-	Cj1122c	-	-	putative integral membrane protein
+1055670..1056257	-	195	218562737	pglD	Cj1123c	-	COG2171E	acetyltransferase
+1056244..1056846	-	200	218562738	pglC	Cj1124c	-	COG2148M	galactosyltransferase
+1056839..1057969	-	376	218562739	pglA	Cj1125c	-	COG0438M	GalNAc transferase
+1057979..1060120	-	713	218562740	pglB	Cj1126c	-	COG1287R	oligosaccharide transferase to N-glycosylate proteins
+1060124..1061221	-	365	218562741	pglJ	Cj1127c	-	COG0438M	GalNAc transferase
+1061209..1062138	-	309	218562742	pglI	Cj1128c	-	COG0463M	glucosyl transferase
+1062131..1063210	-	359	218562743	pglH	Cj1129c	-	COG0438M	GalNAc transferase/polymerase
+1063207..1064901	-	564	218562744	pglK	Cj1130c	-	COG1132V	flippase
+1064895..1065881	-	328	218562745	gne	Cj1131c	-	COG1087M	UDP-GlcNAc/Glc 4-epimerase
+1065939..1066733	-	264	218562746	-	Cj1132c	-	COG3298L	hypothetical protein
+1066799..1067827	+	342	218562747	waaC	Cj1133	-	COG0859M	heptosyltransferase I
+1067817..1068704	+	295	218562748	htrB	Cj1134	-	COG1560M	lipid A biosynthesis lauroyl acyltransferase
+1068701..1070248	+	515	218562749	-	Cj1135	-	COG1215M	putative two-domain glucosyltransferase
+1070252..1071424	+	390	218562750	-	Cj1136	-	COG0463M	putative glycosyltransferase
+1071408..1072403	-	331	218562751	-	Cj1137c	-	-	putative glycosyltransferase
+1072461..1073630	+	389	218562752	-	Cj1138	-	COG0463M	putative glycosyltransferase
+1073619..1074530	-	303	218562753	wlaN	Cj1139c	-	COG0463M	beta-1,3 galactosyltransferase
+1074585..1075469	+	294	218562754	cstIII	Cj1140	-	-	alpha-2,3 sialyltransferase
+1075450..1076481	+	343	218562755	neuB1	Cj1141	-	COG2089M	sialic acid synthase
+1076478..1077593	+	371	218562756	neuC1	Cj1142	-	COG0381M	putative UDP-N-acetylglucosamine 2-epimerase
+1077590..1079200	+	536	218562757	neuA1	Cj1143	-	COG1083M	bifunctional beta-1,4-N-acetylgalactosaminyltransferase/CMP-Neu5Ac synthase
+1079195..1080041	-	281	218562758	-	Cj1145c	-	-	hypothetical protein
+1080025..1080849	-	274	218562759	waaV	Cj1146c	-	COG0463M	putative glucosyltransferase
+1080908..1081867	+	319	218562760	waaF	Cj1148	-	COG0859M	heptosyltransferase II
+1081848..1082408	-	186	218562761	gmhA	Cj1149c	-	COG0279G	phosphoheptose isomerase
+1082405..1083790	-	461	218562762	hldE	Cj1150c	-	COG2870M	D-beta-D-heptose 7-phosphate kinase/D-beta-D-heptose 1-phosphate adenylyltransferase
+1083783..1084736	-	317	218562763	hldD	Cj1151c	-	COG0451MG	ADP-glyceromanno-heptose 6-epimerase
+1084737..1085297	-	186	218562764	gmhB	Cj1152c	-	COG0241E	D,D-heptose 1,7-bisphosphate phosphatase
+1085379..1085681	+	100	218562765	-	Cj1153	-	COG2863C	putative periplasmic cytochrome C
+1085704..1085910	-	68	218562766	-	Cj1154c	-	COG3197P	putative cytochrome oxidase maturation protein cbb3-type
+1085907..1088264	-	785	218562767	-	Cj1155c	-	COG2217P	putative cation-transporting ATPase
+1088373..1089671	+	432	218562768	rho	Cj1156	-	COG1158K	transcription termination factor Rho
+1089675..1091204	+	509	218562769	dnaX	Cj1157	-	COG2812L	DNA polymerase III subunits gamma and tau
+1091201..1091428	-	75	218562770	-	Cj1158c	-	COG5472S	hypothetical protein
+1091407..1091529	-	40	218562771	-	Cj1159c	-	-	hypothetical protein
+1091544..1091723	-	59	218562772	-	Cj1160c	-	COG5472S	hypothetical protein
+1091795..1093894	-	699	218562773	-	Cj1161c	-	COG2217P	putative cation-transporting ATPase
+1093894..1094088	-	64	218562774	-	Cj1162c	-	-	putative heavy-metal-associated domain protein
+1094078..1095028	-	316	218562775	-	Cj1163c	-	COG1230P	putative cation transport protein
+1095104..1095367	-	87	218562776	-	Cj1164c	-	COG3809S	hypothetical protein
+1095437..1095931	-	164	218562777	-	Cj1165c	-	COG3610S	putative integral membrane protein
+1095928..1096704	-	258	218562778	-	Cj1166c	-	COG2966S	putative integral membrane protein
+1096771..1097697	+	308	218562779	ldh	Cj1167	-	COG0039C	L-lactate dehydrogenase
+1097694..1098296	-	200	218562780	-	Cj1168c	-	COG0586S	putative integral membrane protein
+1098377..1098604	-	75	218562781	-	Cj1169c	-	-	putative periplasmic protein
+1098615..1100036	-	473	218562782	omp50	Cj1170c	-	-	50 kda outer membrane protein precursor
+1100192..1100674	-	160	218562783	ppi	Cj1171c	-	COG0652O	peptidyl-prolyl cis-trans isomerase
+1100684..1101391	-	235	218562784	-	Cj1172c	-	COG0217S	hypothetical protein
+1101500..1101841	+	113	218562785	-	Cj1173	-	COG2076P	putative multidrug resistance protein
+1101841..1102149	+	102	218562786	-	Cj1174	-	COG2076P	putative multidrug resistance protein
+1102167..1103759	-	530	218562787	argS	Cj1175c	-	COG0018J	arginyl-tRNA synthetase
+1103771..1104010	-	79	218562788	tatA	Cj1176c	-	COG1826U	Sec-independent protein translocase
+1104012..1104635	-	207	218562789	gmk	Cj1177c	-	COG0194F	guanylate kinase
+1104632..1106260	-	542	218562790	-	Cj1178c	-	-	highly acidic protein
+1106317..1107084	-	255	218562791	fliR	Cj1179c	-	COG1684NU	flagellar biosynthesis protein FliR
+1107071..1107706	-	211	218562792	-	Cj1180c	-	COG1136V	putative ABC transporter ATP-binding protein
+1107719..1108792	-	357	218562793	tsf	Cj1181c	-	COG0264J	elongation factor Ts
+1108792..1109583	-	263	218562794	rpsB	Cj1182c	-	COG0052J	30S ribosomal protein S2
+1109699..1110862	-	387	218562795	cfa	Cj1183c	-	COG2230M	cyclopropane-fatty-acyl-phospholipid synthase
+1110990..1112114	-	374	218562796	petC	Cj1184c	-	COG2857C	putative ubiquinol-cytochrome C reductase cytochrome C subunit
+1112111..1113361	-	416	218562797	petB	Cj1185c	-	COG1290C	putative ubiquinol-cytochrome C reductase cytochrome B subunit
+1113363..1113866	-	167	218562798	petA	Cj1186c	-	COG0723C	putative ubiquinol-cytochrome C reductase iron-sulfur subunit
+1113956..1115242	-	428	218562799	arsB	Cj1187c	-	COG1055P	arsenical pump membrane protein
+1115243..1117102	-	619	218562800	gidA	Cj1188c	-	COG0445D	tRNA uridine 5-carboxymethylaminomethyl modification enzyme GidA
+1117190..1117687	-	165	218562801	cetB	Cj1189c	-	COG2202T	bipartate energy taxis response protein CetB
+1117705..1119084	-	459	218562802	cetA	Cj1190c	-	COG0840NT	bipartate energy taxis response protein CetA
+1119205..1119699	-	164	218562803	-	Cj1191c	-	COG2202T	putative PAS domain containing signal-transduction sensor protein
+1119968..1121344	+	458	218562804	dctA	Cj1192	-	COG1301C	putative C4-dicarboxylate transport protein
+1121341..1122147	-	268	218562805	-	Cj1193c	-	-	putative periplasmic protein
+1122289..1123815	+	508	218562806	-	Cj1194	-	COG0306P	putative phosphate permease
+1123823..1125001	-	392	218562807	pyrC2	Cj1195c	-	COG0044F	dihydroorotase
+1125011..1125907	-	298	218562808	gpsA	Cj1196c	-	COG0240C	NAD(P)H-dependent glycerol-3-phosphate dehydrogenase
+1125904..1127322	-	472	218562809	gatB	Cj1197c	-	COG0064J	aspartyl/glutamyl-tRNA amidotransferase subunit B
+1127437..1127931	+	164	218562810	-	Cj1198	-	COG1854T	S-ribosylhomocysteinase
+1128243..1129235	+	330	218562811	-	Cj1199	-	COG3491R	putative iron/ascorbate-dependent oxidoreductase
+1129228..1130016	+	262	218562812	-	Cj1200	-	COG1464P	putative NLPA family lipoprotein
+1130028..1132292	+	754	218562813	metE	Cj1201	-	COG0620E	5-methyltetrahydropteroyltriglutamate--homocysteine S-methyltransferase
+1132302..1133150	+	282	218562814	metF	Cj1202	-	COG0685E	5,10-methylenetetrahydrofolate reductase
+1133172..1133363	-	63	218562815	-	Cj1203c	-	-	putative integral membrane protein
+1133360..1134040	-	226	218562816	atpB	Cj1204c	-	COG0356C	F0F1 ATP synthase subunit A
+1134109..1135449	-	446	218562817	radA	Cj1205c	-	COG1066O	DNA repair protein RadA
+1135449..1136315	-	288	218562818	ftsY	Cj1206c	-	COG0552U	putative signal recognition particle protein
+1136315..1136872	-	185	218562819	-	Cj1207c	-	COG0526OC	putative lipoprotein thiredoxin
+1136955..1137581	+	208	218562820	-	Cj1208	-	COG0212H	putative 5-formyltetrahydrofolate cyclo-ligase family protein
+1137502..1139055	+	517	218562821	-	Cj1209	-	COG1418R	phosphodiesterase
+1139064..1139621	+	185	218562822	-	Cj1210	-	COG0586S	putative integral membrane protein
+1139621..1140880	+	419	218562823	-	Cj1211	-	-	putative competence family protein
+1140824..1141630	-	268	218562824	rbn	Cj1212c	-	COG1295S	putative ribonuclease BN
+1141634..1143016	-	460	218562825	glcD	Cj1213c	-	COG0277C	putative glycolate oxidase subunit D
+1143019..1143744	-	241	218562826	-	Cj1214c	-	-	putative exporting protein
+1143866..1145026	+	386	218562827	-	Cj1215	-	COG0739M	putative peptidase M23 family protein
+1145023..1145226	-	67	218562828	-	Cj1216c	-	-	hypothetical protein
+1145228..1145908	-	226	218562829	-	Cj1217c	-	COG1496S	hypothetical protein
+1145872..1146483	-	203	218562830	ribA	Cj1218c	-	COG0307H	riboflavin synthase subunit alpha
+1146492..1149032	-	846	218562831	-	Cj1219c	-	-	putative periplasmic protein
+1149194..1149454	+	86	218562832	groES	Cj1220	-	COG0234O	co-chaperonin GroES
+1149475..1151112	+	545	218562833	groEL	Cj1221	-	COG0459O	chaperonin GroEL
+1151155..1152345	-	396	218562834	dccS	Cj1222c	-	COG0642T	two-component sensor histidine kinase
+1152338..1153003	-	221	218562835	dccR	Cj1223c	-	COG0745TK	two-component regulator
+1153151..1153750	+	199	218562836	-	Cj1224	-	COG2703P	putative iron-binding protein
+1153761..1154009	+	82	218562837	-	Cj1225	-	COG4710R	hypothetical protein
+1154267..1155514	-	415	218562838	-	Cj1226c	-	COG0642T	putative two-component sensor
+1155511..1156185	-	224	218562839	-	Cj1227c	-	COG0745TK	putative two-component regulator
+1156261..1157679	-	472	218562840	htrA	Cj1228c	-	COG0265O	serine protease
+1157879..1158772	+	297	218562841	cbpA	Cj1229	-	COG0484O	putative curved-DNA binding protein
+1158788..1159162	+	124	218562842	hspR	Cj1230	-	COG0789K	heat shock transcriptional regulator
+1159168..1160793	+	541	218562843	kefB	Cj1231	-	COG0475P	putative glutathione-regulated potassium-efflux system protein
+1160803..1161135	+	110	218562844	-	Cj1232	-	-	hypothetical protein
+1161132..1161752	+	206	218562845	-	Cj1233	-	COG0546R	putative HAD-superfamily hydrolase
+1161808..1163802	+	664	218562846	glyS	Cj1234	-	COG0751J	glycyl-tRNA synthetase subunit beta
+1163799..1164620	+	273	218562847	-	Cj1235	-	COG0739M	putative peptidase M23 family protein
+1164617..1165567	+	316	218562848	-	Cj1236	-	COG1565S	hypothetical protein
+1165564..1166538	-	324	218562849	-	Cj1237c	-	COG0248FP	putative phosphatase
+1166594..1167367	+	257	218562850	pdxJ	Cj1238	-	COG0854H	pyridoxine 5'-phosphate synthase
+1167364..1168458	+	364	218562851	pdxA	Cj1239	-	COG1995H	4-hydroxythreonine-4-phosphate dehydrogenase
+1168448..1169050	-	200	218562852	-	Cj1240c	-	-	putative periplasmic protein
+1169163..1170362	+	399	218562853	-	Cj1241	-	COG2814G	putative MFS transport protein
+1170418..1170738	+	106	218562854	-	Cj1242	-	-	hypothetical protein
+1170922..1171944	+	340	218562855	hemE	Cj1243	-	COG0407H	uroporphyrinogen decarboxylase
+1171941..1172843	+	300	218562856	-	Cj1244	-	COG0731C	putative radical SAM domain protein
+1172840..1174036	-	398	218562857	-	Cj1245c	-	-	hypothetical protein
+1174038..1175840	-	600	218562858	uvrC	Cj1246c	-	COG0322L	excinuclease ABC subunit C
+1175833..1176327	-	164	218562859	-	Cj1247c	-	-	hypothetical protein
+1176466..1178001	+	511	218562860	guaA	Cj1248	-	COG0519F	GMP synthase
+1178087..1179547	+	486	218562861	-	Cj1249	-	COG1196D	hypothetical protein
+1179787..1181037	+	416	218562862	purD	Cj1250	-	COG0151F	phosphoribosylamine--glycine ligase
+1181034..1181486	+	150	218562863	-	Cj1251	-	COG1714S	hypothetical protein
+1181476..1183524	+	682	218562864	-	Cj1252	-	COG1452M	putative periplasmic protein
+1183594..1185753	+	719	218562865	pnp	Cj1253	-	COG1185J	polynucleotide phosphorylase/polyadenylase
+1185750..1186232	+	160	218562866	-	Cj1254	-	COG3663L	hypothetical protein
+1186290..1186499	+	69	218562867	-	Cj1255	-	COG1942R	putative isomerase
+1186496..1187158	-	220	218562868	-	Cj1256c	-	-	hypothetical protein
+1187176..1188360	-	394	218562869	-	Cj1257c	-	COG2814G	putative efflux pump
+1188414..1188869	+	151	218562870	-	Cj1258	-	COG0394T	putative phosphotyrosine protein phosphatase
+1189121..1190395	+	424	218562871	porA	Cj1259	-	-	major outer membrane protein
+1190510..1191631	-	373	218562872	dnaJ	Cj1260c	-	COG0484O	chaperone protein DnaJ
+1191788..1192459	+	223	218562873	racR	Cj1261	-	COG0745TK	two-component regulator
+1192456..1193691	+	411	218562874	racS	Cj1262	-	COG0642T	two-component sensor histidine kinase
+1193691..1194263	+	190	218562875	recR	Cj1263	-	COG0353L	recombination protein RecR
+1194260..1194796	-	178	218562876	hydD	Cj1264c	-	COG0680C	putative hydrogenase maturation protease
+1194793..1195485	-	230	218562877	hydC	Cj1265c	-	COG1969C	Ni/Fe-hydrogenase B-type cytochrome subunit
+1195496..1197211	-	571	218562878	hydB	Cj1266c	-	COG0374C	Ni/Fe-hydrogenase large subunit
+1197214..1198353	-	379	218562879	hydA	Cj1267c	-	COG1740C	Ni/Fe-hydrogenase small chain
+1198474..1200315	-	613	218562880	mnmC	Cj1268c	-	COG4121S	5-methylaminomethyl-2-thiouridine methyltransferase
+1200312..1202291	-	659	218562881	amiA	Cj1269c	-	COG0860M	N-acetylmuramoyl-L-alanine amidase
+1202291..1203382	-	363	218562882	-	Cj1270c	-	COG2070R	putative 2-nitropropane dioxygenase,oxidoreductase protein
+1203379..1204584	-	401	218562883	tyrS	Cj1271c	-	COG0162J	tyrosyl-tRNA synthetase
+1204596..1206791	-	731	218562884	spoT	Cj1272c	-	COG0317TK	putative guanosine-3',5'-bis(diphosphate) 3'-pyrophosphohydrolase
+1206775..1206999	-	74	218562885	rpoZ	Cj1273c	-	COG1758K	DNA-directed RNA polymerase subunit omega
+1207010..1207729	-	239	218562886	pyrH	Cj1274c	-	COG0528F	uridylate kinase
+1207781..1208974	-	397	218562887	-	Cj1275c	-	COG0739M	putative peptidase M23 family protein
+1208971..1209777	-	268	218562888	-	Cj1276c	-	-	putative integral membrane protein
+1209764..1210429	-	221	218562889	-	Cj1277c	-	COG1136V	putative ABC transporter ATP-binding protein
+1210499..1211677	-	392	218562890	trmB	Cj1278c	-	COG0220R	tRNA (guanine-N(7)-)-methyltransferase
+1211677..1212912	-	411	218562891	-	Cj1279c	-	COG3401R	putative fibronectin domain-containing lipoprotein
+1212857..1213825	-	322	218562892	-	Cj1280c	-	COG0564J	putative ribosomal pseudouridine synthase
+1213903..1215003	+	366	218562893	mrdB	Cj1282	-	COG0772D	RodA protein
+1215456..1216799	+	447	218562894	ktrB	Cj1283	-	COG0168P	putative K+ uptake protein
+1216810..1217460	+	216	218562895	ktrA	Cj1284	-	COG0569P	putative K+ uptake protein
+1217457..1218128	-	223	218562896	-	Cj1285c	-	COG1427R	hypothetical protein
+1218134..1218760	-	208	218562897	upp	Cj1286c	-	COG0035F	uracil phosphoribosyltransferase
+1218757..1219992	-	411	218562898	-	Cj1287c	-	COG0281C	malate oxidoreductase
+1219994..1221385	-	463	218562899	gltX	Cj1288c	-	COG0008J	glutamyl-tRNA synthetase
+1221450..1222265	+	271	218562900	-	Cj1289	-	-	putative periplasmic protein
+1222303..1223634	-	443	218562901	accC	Cj1290c	-	COG0439I	biotin carboxylase
+1223636..1224091	-	151	218562902	accB	Cj1291c	-	COG0511I	putative biotin carboxyl carrier protein of acetyl-CoA carboxylase
+1224239..1224799	+	186	218562903	dcd	Cj1292	-	COG0717F	deoxycytidine triphosphate deaminase
+1224849..1225853	+	334	218562904	pseB	Cj1293	-	COG1086MG	UDP-GlcNAc-specific C4,6 dehydratase/C5 epimerase
+1225855..1226985	+	376	218562905	pseC	Cj1294	-	COG0399M	C4 aminotransferase
+1226978..1228285	+	435	218562906	-	Cj1295	-	COG4310R	hypothetical protein
+1228282..1228641	+	119	218562907	-	Cj1296	-	COG2746V	hypothetical protein
+1228638..1229075	+	145	218562908	-	Cj1297	-	COG2746V	hypothetical protein
+1229096..1229887	+	263	218562909	-	Cj1298	-	COG2746V	putative N-acetyltransferase
+1229918..1230148	+	76	218562910	acpP2	Cj1299	-	COG0236IQ	putative acyl carrier protein
+1230145..1231038	+	297	218562911	-	Cj1300	-	COG2230M	putative SAM domain containing methyltransferase
+1231031..1231447	+	138	218562912	-	Cj1301	-	-	hypothetical protein
+1231444..1233006	+	520	218562913	-	Cj1302	-	COG3882Q	putative HAD-superfamily hydrolase
+1232996..1234057	+	353	218562914	fabH2	Cj1303	-	COG0332I	3-oxoacyl-(acyl carrier protein) synthase III
+1234057..1234278	+	73	218562915	acpP3	Cj1304	-	-	putative acyl carrier protein
+1234292..1235509	-	405	218562916	-	Cj1305c	-	-	hypothetical protein
+1235522..1236748	-	408	218562917	-	Cj1306c	-	-	hypothetical protein
+1236809..1238317	+	502	218562918	-	Cj1307	-	COG1020Q	putative amino acid activating enzyme
+1238357..1238584	+	75	218562919	-	Cj1308	-	-	putative acyl carrier protein
+1238581..1239651	-	356	218562920	-	Cj1309c	-	-	hypothetical protein
+1239673..1240887	-	404	218562921	-	Cj1310c	-	-	hypothetical protein
+1240966..1241664	+	232	218562922	pseF	Cj1311	-	COG1083M	putative acylneuraminate cytidylyltransferase
+1241648..1242472	+	274	218562923	pseG	Cj1312	-	COG3980M	nucleotidase specific for PseC product,UDP-4-amino-4,6-dideoxy-beta-L-AltNAc
+1242469..1242942	+	157	218562924	pseH	Cj1313	-	COG1670J	N-acetyltransferase specific for PseC product,UDP-4-amino-4,6-dideoxy-beta-L-AltNAc
+1242907..1243653	-	248	218562925	hisF	Cj1314c	-	COG0107E	imidazole glycerol phosphate synthase subunit HisF
+1243654..1244259	-	201	218562926	hisH	Cj1315c	-	COG0118E	imidazole glycerol phosphate synthase subunit HisH
+1244256..1245392	-	378	218562927	pseA	Cj1316c	-	COG0037D	pseudaminic acid biosynthesis PseA protein
+1245650..1246681	+	343	218562928	pseI	Cj1317	-	COG2089M	Pse synthetase
+1246678..1248627	+	649	218562929	maf1	Cj1318	-	COG2604S	motility accessory factor
+1248624..1249595	+	323	218562930	-	Cj1319	-	COG0451MG	putative nucleotide sugar dehydratase
+1249588..1250742	+	384	218562931	-	Cj1320	-	COG0399M	putative DegT family aminotransferase
+1250852..1251394	+	180	218562932	-	Cj1321	-	COG0110R	putative transferase
+1251467..1251787	+	106	218562933	-	Cj1322	-	COG1250I	hypothetical protein
+1251775..1252161	+	128	218562934	-	Cj1323	-	-	hypothetical protein
+1252278..1253399	+	373	218562935	-	Cj1324	-	COG0037D	hypothetical protein
+1253417..1254092	+	224	218562936	-	Cj1325	-	COG2264J	putative methyltransferase
+1254132..1255136	+	334	218562937	neuB2	Cj1327	-	COG2089M	N-acetylneuraminic acid synthetase
+1255129..1256283	+	384	218562938	neuC2	Cj1328	-	COG0381M	putative UDP-N-acetylglucosamine 2-epimerase
+1256292..1257317	+	341	218562939	-	Cj1329	-	COG1208MJ	putative sugar-phosphate nucleotide transferase
+1257314..1258219	+	301	218562940	-	Cj1330	-	COG0673R	hypothetical protein
+1258212..1258919	+	235	218562941	ptmB	Cj1331	-	COG1083M	acylneuraminate cytidylyltransferase
+1258919..1259689	+	256	218562942	ptmA	Cj1332	-	COG1028IQR	flagellin modification protein A
+1259677..1261638	+	653	218562943	pseD	Cj1333	-	COG2604S	PseD protein
+1261635..1263494	+	619	218562944	maf3	Cj1334	-	COG2604S	motility accessory factor
+1263507..1265454	+	649	218562945	maf4	Cj1335	-	COG2604S	motility accessory factor
+1265451..1267337	+	628	218562946	pseE	Cj1337	-	COG2604S	PseE protein
+1267368..1269086	-	572	218562947	flaB	Cj1338c	-	COG1344N	flagellin
+1269232..1270950	-	572	218562948	flaA	Cj1339c	-	COG1344N	flagellin
+1271047..1272864	-	605	218562949	-	Cj1340c	-	COG2604S	hypothetical protein
+1272861..1274684	-	607	218562950	maf6	Cj1341c	-	COG2604S	motility accessory factor
+1274694..1275935	-	413	218562951	maf7	Cj1342c	-	-	motility accessory factor
+1275935..1276450	-	171	218562952	-	Cj1343c	-	-	putative periplasmic protein
+1276451..1277458	-	335	218562953	-	Cj1344c	-	COG0533O	putative DNA-binding/iron metalloprotein/AP endonuclease
+1277455..1278849	-	464	218562954	-	Cj1345c	-	COG3608R	putative periplasmic protein
+1278851..1279921	-	356	218562955	dxr	Cj1346c	-	COG0743I	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+1279918..1280643	-	241	218562956	cdsA	Cj1347c	-	COG0575I	phosphatidate cytidylyltransferase
+1280652..1280990	-	112	218562957	-	Cj1348c	-	-	putative coiled-coil protein
+1280992..1282299	-	435	218562958	-	Cj1349c	-	COG1293K	putative fibronectin/fibrinogen-binding protein
+1282361..1282936	+	191	218562959	mobA	Cj1350	-	COG0746H	putative molybdopterin-guanine dinucleotide biosynthesis protein
+1282933..1283922	+	329	218562960	pldA	Cj1351	-	COG2829M	phospholipase A
+1284008..1284976	+	322	218562961	ceuB	Cj1352	-	COG4606P	enterochelin uptake permease
+1284969..1285907	+	312	218562962	ceuC	Cj1353	-	COG4605P	enterochelin uptake permease
+1285904..1286659	+	251	218562963	ceuD	Cj1354	-	COG4604P	enterochelin uptake ATP-binding protein
+1286672..1287664	+	330	218562964	ceuE	Cj1355	-	COG4607P	enterochelin uptake periplasmic binding protein
+1287890..1288444	-	184	218562965	-	Cj1356c	-	-	putative integral membrane protein
+1288580..1290412	-	610	218562966	nrfA	Cj1357c	-	COG3303P	putative periplasmic cytochrome C
+1290427..1290942	-	171	218562967	nrfH	Cj1358c	-	COG3005C	putative periplasmic cytochrome C
+1291131..1293215	+	694	218562968	ppk	Cj1359	-	COG0855P	polyphosphate kinase
+1293527..1293571	-	14	218562969	-	Cj1360c	-	-	putative proteolysis tag for 10Sa_RNA
+1293659..1294111	-	150	218562970	-	Cj1361c	-	-	hypothetical protein
+1294160..1295167	+	335	218562971	ruvB	Cj1362	-	COG2255L	Holliday junction DNA helicase RuvB
+1295171..1296214	+	347	218562972	amaA	Cj1363	-	COG0628R	acid membrane antigen A
+1296244..1297635	-	463	218562973	fumC	Cj1364c	-	COG0114C	fumarate hydratase
+1297691..1300816	-	1041	218562974	-	Cj1365c	-	COG1404O	putative secreted serine protease
+1300819..1302615	-	598	218562975	glmS	Cj1366c	-	COG0449M	glucosamine--fructose-6-phosphate aminotransferase
+1302620..1304968	-	782	218562976	-	Cj1367c	-	COG2844O	putative nucleotidyltransferase
+1305112..1306176	+	354	218562977	-	Cj1368	-	COG1060HR	hypothetical protein
+1306186..1307505	+	439	218562978	-	Cj1369	-	COG2252R	putative permease
+1307519..1307962	+	147	218562979	-	Cj1370	-	COG2236R	putative nucleotide phosphoribosyltransferase
+1308007..1308705	+	232	218562980	-	Cj1371	-	COG2853M	putative periplasmic protein
+1308715..1309284	+	189	218562981	-	Cj1372	-	COG2854Q	putative periplasmic protein
+1309284..1311755	+	823	218562982	-	Cj1373	-	COG1033R	putative integral membrane protein
+1311786..1312388	-	200	218562983	-	Cj1374c	-	COG0127F	putative deoxyribonucleotide triphosphate pyrophosphatase
+1312555..1313850	+	431	218562984	-	Cj1375	-	COG2814G	putative multidrug efflux transporter
+1313847..1314656	+	269	218562985	-	Cj1376	-	COG2819R	putative periplasmic protein
+1314649..1316310	-	553	218562986	-	Cj1377c	-	COG1149C	putative ferredoxin
+1316388..1317710	+	440	218562987	selA	Cj1378	-	COG1921E	selenocysteine synthase
+1317707..1319512	+	601	218562988	selB	Cj1379	-	COG3276J	putative selenocysteine-specific elongation factor
+1319561..1320271	+	236	218562989	-	Cj1380	-	COG1651O	putative periplasmic protein
+1320277..1320807	+	176	218562990	-	Cj1381	-	-	putative lipoprotein
+1320852..1321343	-	163	218562991	fldA	Cj1382c	-	COG0716C	flavodoxin FldA
+1321343..1322038	-	231	218562992	-	Cj1383c	-	-	hypothetical protein
+1322041..1322355	-	104	218562993	-	Cj1384c	-	COG4378S	hypothetical protein
+1322526..1323950	+	474	218562994	katA	Cj1385	-	COG0753P	catalase
+1324007..1324477	+	156	218562995	-	Cj1386	-	COG0666R	ankyrin-repeat containing protein
+1324478..1325134	-	218	218562996	-	Cj1387c	-	COG2964S	helix-turn-helix containing protein
+1325302..1325664	+	120	218562997	-	Cj1388	-	COG0251J	putative endoribonuclease L-PSP
+1327120..1327257	+	45	218562998	metC'	Cj1392	-	-	putative cystathionine beta-lyase, N-terminus
+1327236..1328282	+	348	218562999	metC'	Cj1393	-	COG0626E	putative cystathionine beta-lyase
+1328292..1329659	+	455	218563000	-	Cj1394	-	COG0015F	adenylosuccinate lyase
+1331090..1331314	+	74	218563001	-	Cj1397	-	COG1918P	putative ferrous iron transport protein
+1331311..1333152	+	613	218563002	feoB	Cj1398	-	COG0370P	ferrous iron transport protein
+1333149..1334642	-	497	218563003	hydA2	Cj1399c	-	COG1740C	putative Ni/Fe-hydrogenase small subunit
+1334646..1335470	-	274	218563004	fabI	Cj1400c	-	COG0623I	enoyl-(acyl carrier protein) reductase
+1335474..1336145	-	223	218563005	tpiA	Cj1401c	-	COG0149G	triosephosphate isomerase
+1336142..1337344	-	400	218563006	pgk	Cj1402c	-	COG0126G	phosphoglycerate kinase
+1337347..1338345	-	332	218563007	gapA	Cj1403c	-	COG0057G	glyceraldehyde 3-phosphate dehydrogenase
+1338404..1338949	+	181	218563008	nadD	Cj1404	-	COG1057H	putative nicotinate-nucleotide adenylyltransferase
+1338977..1339303	+	108	218563009	-	Cj1405	-	COG0799S	hypothetical protein
+1339362..1339712	-	116	218563010	-	Cj1406c	-	-	putative periplasmic protein
+1339759..1341147	-	462	218563011	-	Cj1407c	-	COG1109G	putative phospho-sugar mutase
+1341250..1341786	+	178	218563012	fliL	Cj1408	-	COG1580N	flagellar basal body-associated protein FliL
+1341786..1342133	+	115	218563013	acpS	Cj1409	-	COG0736I	4'-phosphopantetheinyl transferase
+1342134..1342553	-	139	218563014	-	Cj1410c	-	-	hypothetical protein
+1342550..1343911	-	453	218563015	-	Cj1411c	-	COG2124Q	putative cytochrome P450
+1343908..1345029	-	373	218563016	-	Cj1412c	-	-	putative integral membrane protein
+1345102..1346286	-	394	218563017	kpsS	Cj1413c	-	COG3562M	capsule polysaccharide modification protein
+1346283..1348352	-	689	218563018	kpsC	Cj1414c	-	COG3563M	capsule polysaccharide modification protein
+1348349..1348861	-	170	218563019	cysC	Cj1415c	-	COG0529P	adenylylsulfate kinase
+1348851..1349612	-	253	218563020	-	Cj1416c	-	COG1213M	putative sugar nucleotidyltransferase
+1349614..1350216	-	200	218563021	-	Cj1417c	-	COG2071R	putative amidotransferase
+1350207..1352546	-	779	218563022	-	Cj1418c	-	COG0574G	hypothetical protein
+1352561..1353322	-	253	218563023	-	Cj1419c	-	COG2226H	putative methyltransferase
+1353375..1354148	-	257	218563024	-	Cj1420c	-	COG2226H	putative methyltransferase
+1354215..1356053	-	612	218563025	-	Cj1421c	-	-	putative sugar transferase
+1356108..1357985	-	625	218563026	-	Cj1422c	-	-	putative sugar transferase
+1358036..1358701	-	221	218563027	hddC	Cj1423c	-	COG1208MJ	putative D-glycero-D-manno-heptose 1-phosphate guanosyltransferase
+1358689..1359294	-	201	218563028	gmhA2	Cj1424c	-	COG0279G	phosphoheptose isomerase
+1359282..1360301	-	339	218563029	hddA	Cj1425c	-	COG2605R	putative D-glycero-D-manno-heptose 7-phosphate kinase
+1360321..1361172	-	283	218563030	-	Cj1426c	-	-	putative methyltransferase family protein
+1361191..1362132	-	313	218563031	-	Cj1427c	-	COG0451MG	putative sugar-nucleotide epimerase/dehydratease
+1362156..1363196	-	346	218563032	fcl	Cj1428c	-	COG0451MG	GDP-L-fucose synthetase
+1363196..1364122	-	308	218563033	-	Cj1429c	-	-	hypothetical protein
+1364126..1364671	-	181	218563034	rfbC	Cj1430c	-	COG1898M	putative dTDP-4-dehydrorhamnose 3,5-epimerase
+1364671..1366419	-	582	218563035	hddC	Cj1431c	-	-	capsular polysaccharide heptosyltransferase
+1366422..1369517	-	1031	218563036	-	Cj1432c	-	COG5610R	putative sugar transferase
+1369527..1370633	-	368	218563037	-	Cj1433c	-	COG2896H	hypothetical protein
+1370667..1372004	-	445	218563038	-	Cj1434c	-	COG0463M	putative sugar transferase
+1372056..1372691	-	211	218563039	-	Cj1435c	-	COG0560E	putative phosphatase
+1372695..1373867	-	390	218563040	-	Cj1436c	-	COG0079E	aminotransferase
+1373917..1375020	-	367	218563041	-	Cj1437c	-	COG0079E	aminotransferase
+1375007..1377337	-	776	218563042	-	Cj1438c	-	COG0463M	putative sugar transferase
+1377339..1378445	-	368	218563043	glf	Cj1439c	-	COG0562M	UDP-galactopyranose mutase
+1378483..1379706	-	407	218563044	-	Cj1440c	-	COG0463M	putative sugar transferase
+1379716..1380897	-	393	218563045	kfiD	Cj1441c	-	COG1004M	UDP-glucose 6-dehydrogenase
+1380894..1382528	-	544	218563046	-	Cj1442c	-	COG4092M	putative sugar transferase
+1382528..1383475	-	315	218563047	kpsF	Cj1443c	-	COG0794M	D-arabinose 5-phosphate isomerase
+1383486..1385144	-	552	218563048	kpsD	Cj1444c	-	COG1596M	capsule polysaccharide export system periplasmic protein
+1385146..1386264	-	372	218563049	kpsE	Cj1445c	-	COG3524M	capsule polysaccharide export system inner membrane protein
+1386264..1386926	-	220	218563050	kpsT	Cj1447c	-	COG1134GM	capsule polysaccharide export ATP-binding protein
+1386923..1387705	-	260	218563051	kpsM	Cj1448c	-	COG1682GM	capsule polysaccharide export system inner membrane protein
+1387777..1388184	-	135	218563052	-	Cj1449c	-	COG3787S	hypothetical protein
+1388259..1388822	+	187	218563053	-	Cj1450	-	-	putative ATP/GTP-binding protein
+1388859..1389548	+	229	218563054	dut	Cj1451	-	-	dUTPase
+1389550..1390263	+	237	218563055	-	Cj1452	-	-	putative integral membrane protein
+1390246..1391211	-	321	218563056	tilS	Cj1453c	-	COG0037D	putative tRNA(Ile)-lysidine synthase
+1391201..1392520	-	439	218563057	-	Cj1454c	-	COG0621J	putative radical SAM domain family protein
+1392594..1393691	+	365	218563058	prfB	Cj1455	-	COG1186J	peptide chain release factor 2
+1393849..1394163	-	104	218563059	-	Cj1456c	-	-	putative periplasmic protein
+1394285..1395403	-	372	218563060	truD	Cj1457c	-	COG0585S	tRNA pseudouridine synthase D
+1395372..1396193	-	273	218563061	thiL	Cj1458c	-	COG0611H	thiamine monophosphate kinase
+1396280..1397353	+	357	218563062	-	Cj1459	-	-	hypothetical protein
+1397350..1397733	+	127	218563063	-	Cj1460	-	-	hypothetical protein
+1397726..1398409	+	227	218563064	-	Cj1461	-	COG0742L	putative DNA methylase
+1398468..1399514	+	348	218563065	flgI	Cj1462	-	COG1706N	flagellar basal body P-ring protein
+1399514..1399855	+	113	218563066	flgJ	Cj1463	-	-	hypothetical protein
+1399918..1400115	+	65	218563067	flgM	Cj1464	-	-	hypothetical protein
+1400158..1400592	+	144	218563068	-	Cj1465	-	-	hypothetical protein
+1400602..1402428	+	608	218563069	flgK	Cj1466	-	COG1256N	flagellar hook-associated protein FlgK
+1402445..1403209	+	254	218563070	-	Cj1467	-	-	hypothetical protein
+1403213..1403977	+	254	218563071	-	Cj1468	-	COG0730R	putative integral membrane protein
+1405147..1406706	-	519	218563072	ctsE	Cj1471c	-	COG2804NU	putative type II protein secretion system E protein
+1406696..1407283	-	195	218563073	-	Cj1472c	-	-	hypothetical protein
+1407287..1407895	-	202	218563074	ctsP	Cj1473c	-	COG2805NU	putative ATP/GTP-binding protein
+1407888..1409306	-	472	218563075	ctsD	Cj1474c	-	COG1450NU	putative type II protein secretion system D protein
+1409278..1409595	-	105	218563076	ctsR	Cj1475c	-	-	hypothetical protein
+1409619..1413179	-	1186	218563077	-	Cj1476c	-	COG0674C	pyruvate-flavodoxin oxidoreductase
+1413272..1413913	-	213	218563078	-	Cj1477c	-	COG0546R	putative hydrolase
+1413913..1414872	-	319	218563079	cadF	Cj1478c	-	COG2885M	outer membrane fibronectin-binding protein
+1414997..1415386	-	129	218563080	rpsI	Cj1479c	-	COG0103J	30S ribosomal protein S9
+1415389..1415814	-	141	218563081	rplM	Cj1480c	-	COG0102J	50S ribosomal protein L13
+1415898..1418663	-	921	218563082	-	Cj1481c	-	COG1074L	putative recombination protein RecB
+1418660..1421026	-	788	218563083	-	Cj1482c	-	COG3893L	hypothetical protein
+1421023..1421544	-	173	218563084	-	Cj1483c	-	-	putative lipoprotein
+1421531..1422133	-	200	218563085	-	Cj1484c	-	-	hypothetical protein
+1422130..1422231	-	33	218563086	-	Cj1485c	-	-	putative periplasmic protein
+1422228..1422449	-	73	218563087	-	Cj1486c	-	-	putative periplasmic protein
+1422446..1423309	-	287	218563088	ccoP	Cj1487c	-	COG2010C	cb-type cytochrome C oxidase subunit III
+1423309..1423572	-	87	218563089	ccoQ	Cj1488c	-	COG4736O	cb-type cytochrome C oxidase subunit IV
+1423577..1424242	-	221	218563090	ccoO	Cj1489c	-	COG2993C	cbb3-type cytochrome c oxidase subunit II
+1424255..1425721	-	488	218563091	ccoN	Cj1490c	-	COG3278O	cbb3-type cytochrome c oxidase subunit I
+1425847..1426527	-	226	218563092	-	Cj1491c	-	COG0745TK	putative two-component regulator
+1426530..1427741	-	403	218563093	-	Cj1492c	-	COG0642T	putative two-component sensor
+1427738..1428397	-	219	218563094	-	Cj1493c	-	COG2836S	putative integral membrane protein
+1428394..1429512	-	372	218563095	carA	Cj1494c	-	COG0505EF	carbamoyl phosphate synthase small subunit
+1429512..1430063	-	183	218563096	-	Cj1495c	-	COG2952S	hypothetical protein
+1430156..1430674	-	172	218563097	-	Cj1496c	-	COG3334S	putative periplasmic protein
+1430667..1431095	-	142	218563098	-	Cj1497c	-	-	hypothetical protein
+1431092..1432342	-	416	218563099	purA	Cj1498c	-	COG0104F	adenylosuccinate synthetase
+1432607..1433815	+	402	218563100	-	Cj1500	-	COG2391R	putative inner membrane protein
+1433819..1434046	+	75	218563101	-	Cj1501	-	COG0425O	hypothetical protein
+1434062..1435549	-	495	218563102	putP	Cj1502c	-	COG0591ER	putative sodium/proline symporter
+1435549..1439037	-	1162	218563103	putA	Cj1503c	-	COG1012C	putative proline dehydrogenase/delta-1-pyrroline-5-carboxylate dehydrogenase
+1439168..1440094	-	308	218563104	selD	Cj1504c	-	COG0709E	putative selenide,water dikinase
+1440200..1440772	-	190	218563105	-	Cj1505c	-	COG0425O	putative two-component response regulator
+1440883..1442985	-	700	218563106	-	Cj1506c	-	COG0840NT	putative MCP-type signal transduction protein
+1443095..1443832	-	245	218563107	-	Cj1507c	-	COG2005R	putative regulatory protein
+1443825..1444607	-	260	218563108	fdhD	Cj1508c	-	COG1526C	formate dehydrogenase accessory protein
+1444774..1445706	-	310	218563109	fdhC	Cj1509c	-	COG2864C	putative formate dehydrogenase, cytochrom B subunit
+1445703..1446344	-	213	218563110	fdhB	Cj1510c	-	COG0437C	putative formate dehydrogenase iron-sulfur subunit
+1446341..1449145	-	934	218563111	fdhA	Cj1511c	-	COG0243C	putative formate dehydrogenase large subunit
+1449145..1449336	-	63	218563112	-	Cj1513c	-	-	putative periplasmic protein
+1449311..1450024	-	237	218563113	-	Cj1514c	-	COG3381R	hypothetical protein
+1450328..1451476	-	382	218563114	-	Cj1515c	-	COG0019E	putative decarboxylase
+1451600..1453141	+	513	218563115	-	Cj1516	-	COG2132Q	putative periplasmic oxidoreductase
+1453143..1453364	+	73	218563116	moaD	Cj1517	-	COG1977H	putative molybdopterin converting factor subunit 1
+1453365..1453811	+	148	218563117	moaE	Cj1518	-	COG0314H	putative molybdopterin converting factor subunit 2
+1453815..1455005	+	396	218563118	moeA2	Cj1519	-	COG0303H	putative molybdopterin biosynthesis protein
+1455569..1456000	-	143	218563119	-	Cj1521c	-	COG3512S	putative CRISPR-associated protein
+1455993..1456883	-	296	218563120	-	Cj1522c	-	COG1518L	putative CRISPR-associated protein
+1456880..1459834	-	984	218563121	-	Cj1523c	-	COG3513S	putative CRISPR-associated protein
+1461504..1462493	-	329	218563122	purM	Cj1529c	-	COG0150F	phosphoribosylaminoimidazole synthetase
+1462554..1463159	+	201	218563123	coaE	Cj1530	-	COG0237H	dephospho-CoA kinase
+1463156..1463905	+	249	218563124	dapF	Cj1531	-	COG0253E	diaminopimelate epimerase
+1463880..1464611	+	243	218563125	-	Cj1532	-	COG2992R	putative periplasmic protein
+1464608..1465645	-	345	218563126	-	Cj1533c	-	COG1373R	putative helix-turn-helix containing protein
+1465710..1466159	-	149	218563127	-	Cj1534c	-	COG0783P	putative bacterioferritin
+1466289..1467509	-	406	218563128	pgi	Cj1535c	-	COG0166G	glucose-6-phosphate isomerase
+1467503..1468327	-	274	218563129	galU	Cj1536c	-	COG1210M	UTP--glucose-1-phosphate uridylyltransferase
+1468409..1470382	-	657	218563130	acs	Cj1537c	-	COG0365I	acetyl-CoA synthetase
+1470520..1471515	-	331	218563131	-	Cj1538c	-	COG3839G	putative anion-uptake ABC-transport system ATP-binding protein
+1471517..1472236	-	239	218563132	-	Cj1539c	-	COG4662H	putative anion-uptake ABC-transport system permease
+1472282..1473091	+	269	218563133	-	Cj1540	-	COG2998H	putative periplasmic protein
+1473233..1474000	+	255	218563134	-	Cj1541	-	COG1540R	LamB/YcsF family protein
+1474010..1474750	+	246	218563135	-	Cj1542	-	COG2049E	putative allophanate hydrolase subunit 1
+1474731..1475696	+	321	218563136	-	Cj1543	-	COG1984E	putative allophanate hydrolase subunit 2
+1475693..1476589	-	298	218563137	-	Cj1544c	-	-	putative integral membrane protein
+1476622..1477200	-	192	218563138	-	Cj1545c	-	COG2249R	MdaB protein
+1477300..1477647	+	115	218563139	-	Cj1546	-	COG1733K	putative transcriptional regulator
+1477635..1478084	+	149	218563140	-	Cj1547	-	COG3040M	Blc protein
+1478086..1479162	-	358	218563141	-	Cj1548c	-	COG1064R	putative NADP-dependent alcohol dehydrogenase
+1479390..1482485	-	1031	218563142	hsdR	Cj1549c	-	COG0610V	putative type I restriction enzyme R protein
+1482488..1484254	-	588	218563143	rloH	Cj1550c	-	COG1123R	putative ATP/GTP-binding protein
+1484265..1485407	-	380	218563144	hsdS	Cj1551c	-	COG0732V	putative type I restriction enzyme S protein
+1485626..1487092	-	488	218563145	mloB	Cj1552c	-	COG2865K	hypothetical protein
+1487089..1488591	-	500	218563146	hsdM	Cj1553c	-	COG0286V	putative type I restriction enzyme M protein
+1488961..1489596	-	211	218563147	-	Cj1555c	-	COG2910R	hypothetical protein
+1489789..1490121	+	110	218563148	-	Cj1556	-	COG1733K	putative transcriptional regulator
+1490206..1490379	+	57	218563149	-	Cj1558	-	-	hypothetical protein
+1491162..1491341	+	59	218563150	-	Cj1561	-	COG0640K	putative transcriptional regulator
+1491332..1491484	+	50	218563151	-	Cj1562	-	-	hypothetical protein
+1491492..1491923	-	143	218563152	-	Cj1563c	-	COG0789K	putative transcriptional regulator
+1492003..1493991	+	662	218563153	-	Cj1564	-	COG0840NT	putative methyl-accepting chemotaxis signal transduction protein
+1494034..1496400	-	788	218563154	pflA	Cj1565c	-	-	paralysed flagellum protein
+1496422..1497810	-	462	218563155	nuoN	Cj1566c	-	COG1007C	NADH dehydrogenase I chain N
+1497800..1499287	-	495	218563156	nuoM	Cj1567c	-	COG1008C	NADH dehydrogenase I chain M
+1499289..1501079	-	596	218563157	nuoL	Cj1568c	-	COG1009CP	NADH dehydrogenase subunit L
+1501081..1501377	-	98	218563158	nuoK	Cj1569c	-	COG0713C	NADH dehydrogenase I chain K
+1501374..1501892	-	172	218563159	nuoJ	Cj1570c	-	COG0839C	NADH dehydrogenase subunit J
+1501889..1502530	-	213	218563160	nuoI	Cj1571c	-	COG1143C	NADH dehydrogenase subunit I
+1502540..1503538	-	332	218563161	nuoH	Cj1572c	-	COG1005C	NADH dehydrogenase subunit H
+1503531..1505993	-	820	218563162	nuoG	Cj1573c	-	COG1034C	NADH dehydrogenase subunit G
+1505990..1506682	-	230	218563163	-	Cj1574c	-	-	hypothetical protein
+1506679..1506906	-	75	218563164	-	Cj1575c	-	-	hypothetical protein
+1506903..1508129	-	408	218563165	nuoD	Cj1576c	-	COG0649C	NADH dehydrogenase subunit D
+1508131..1508925	-	264	218563166	nuoC	Cj1577c	-	COG0852C	NADH dehydrogenase subunit C
+1508922..1509425	-	167	218563167	nuoB	Cj1578c	-	COG0377C	NADH dehydrogenase subunit B
+1509407..1509796	-	129	218563168	nuoA	Cj1579c	-	COG0838C	NADH dehydrogenase subunit A
+1509909..1510574	-	221	218563169	-	Cj1580c	-	COG1123R	putative peptide ABC transporter ATP-binding protein
+1510567..1511277	-	236	218563170	-	Cj1581c	-	COG0444EP	putative peptide ABC transporter ATP-binding protein
+1511274..1512068	-	264	218563171	-	Cj1582c	-	COG1173EP	putative peptide ABC transporter permease
+1512055..1512999	-	314	218563172	-	Cj1583c	-	COG0601EP	putative peptide ABC transporter permease
+1512999..1514534	-	511	218563173	-	Cj1584c	-	COG0747E	putative peptide ABC transporter periplasmic peptide-binding protein
+1514644..1517415	-	923	218563174	-	Cj1585c	-	COG0277C	putative oxidoreductase
+1517567..1517989	+	140	218563175	cgb	Cj1586	-	COG1017C	single domain haemoglobin
+1518009..1519640	-	543	218563176	-	Cj1587c	-	COG4615QP	multidrug transporter membrane component/ATP-binding component
+1519690..1520985	-	431	218563177	-	Cj1588c	-	-	putative MFS transport protein
+1521072..1521869	+	265	218563178	-	Cj1589	-	COG0491R	hypothetical protein
+1521957..1522175	+	72	218563179	infA	Cj1590	-	COG0361J	translation initiation factor IF-1
+1522347..1522460	+	37	218563180	rpmJ	Cj1591	-	-	50S ribosomal protein L36
+1522463..1522828	+	121	218563181	rpsM	Cj1592	-	COG0099J	30S ribosomal protein S13
+1522838..1523230	+	130	218563182	rpsK	Cj1593	-	COG0100J	30S ribosomal protein S11
+1523258..1523884	+	208	218563183	rpsD	Cj1594	-	COG0522J	30S ribosomal protein S4
+1523897..1524910	+	337	218563184	rpoA	Cj1595	-	COG0202K	DNA-directed RNA polymerase subunit alpha
+1524914..1525267	+	117	218563185	rplQ	Cj1596	-	COG0203J	50S ribosomal protein L17
+1525440..1526339	+	299	218563186	hisG	Cj1597	-	COG0040E	ATP phosphoribosyltransferase
+1526347..1527633	+	428	218563187	hisD	Cj1598	-	COG0141E	histidinol dehydrogenase
+1527630..1528688	+	352	218563188	hisB	Cj1599	-	COG0131E	imidazole glycerol-phosphate dehydratase/histidinol phosphatase
+1528685..1529272	+	195	218563189	hisH	Cj1600	-	COG0118E	imidazole glycerol phosphate synthase subunit HisH
+1529269..1530000	+	243	218563190	hisA	Cj1601	-	COG0106E	1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase
+1529985..1530941	+	318	218563191	-	Cj1602	-	COG2958S	hypothetical protein
+1530942..1531709	+	255	218563192	hisF	Cj1603	-	COG0107E	imidazole glycerol phosphate synthase subunit HisF
+1531711..1532334	+	207	218563193	hisI	Cj1604	-	COG0139E	bifunctional phosphoribosyl-AMP cyclohydrolase/phosphoribosyl-ATP pyrophosphatase protein
+1532359..1533519	-	386	218563194	dapD	Cj1605c	-	COG2171E	putative 2,3,4,5-tetrahydropyridine-2-carboxylate N-succinyltransferase
+1533545..1534651	-	368	218563195	mrp	Cj1606c	-	COG0489D	putative ATP/GTP-binding protein
+1534774..1535889	+	371	218563196	ispDF	Cj1607	-	COG0245I	bifunctional 2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase/2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase protein
+1535886..1536773	+	295	218563197	-	Cj1608	-	COG0745TK	putative two-component regulator
+1536751..1537911	+	386	218563198	-	Cj1609	-	COG2046P	putative sulfate adenylyltransferase
+1537916..1538416	+	166	218563199	pgpA	Cj1610	-	COG1267I	putative phosphatidylglycerophosphatase
+1538495..1538758	+	87	218563200	rpsT	Cj1611	-	COG0268J	30S ribosomal protein S20
+1538777..1539844	+	355	218563201	prfA	Cj1612	-	COG0216J	peptide chain release factor 1
+1539858..1540613	-	251	218563202	-	Cj1613c	-	COG0748P	putative pyridoxamine 5'-phosphate oxidase
+1540807..1542936	+	709	218563203	chuA	Cj1614	-	COG1629P	haemin uptake system outer membrane receptor
+1542911..1543897	+	328	218563204	chuB	Cj1615	-	COG0609P	putative hemin uptake system permease
+1543897..1544673	+	258	218563205	chuC	Cj1616	-	COG1120PH	putative hemin uptake system ATP-binding protein
+1544670..1545476	+	268	218563206	chuD	Cj1617	-	COG0614P	putative hemin uptake system periplasmic hemin-binding protein
+1545473..1546390	-	305	218563207	-	Cj1618c	-	-	putative radical SAM domain protein
+1546496..1547755	+	419	218563208	kgtP	Cj1619	-	COG2814G	alpha-ketoglutarate permease
+1547741..1548760	-	339	218563209	mutY	Cj1620c	-	COG1194L	A/G-specific adenine glycosylase
+1548833..1549585	+	250	218563210	-	Cj1621	-	-	putative periplasmic protein
+1550235..1551245	+	336	218563211	ribD	Cj1622	-	COG0117H	riboflavin-specific deaminase/reductase
+1551226..1551747	+	173	218563212	-	Cj1623	-	-	hypothetical protein
+1551755..1553119	-	454	218563213	sdaA	Cj1624c	-	COG1760E	L-serine dehydratase
+1553134..1554384	-	416	218563214	sdaC	Cj1625c	-	COG0814E	amino acid transporter
+1554644..1555060	-	138	218563215	-	Cj1626c	-	-	putative periplasmic protein
+1555124..1555867	-	247	218563216	-	Cj1627c	-	-	hypothetical protein
+1556025..1556450	+	141	218563217	exbB2	Cj1628	-	COG0811U	putative exbB/tolQ family transport protein
+1556443..1556832	+	129	218563218	exbD2	Cj1629	-	COG0848U	putative exbD/tolR family transport protein
+1556829..1557512	+	227	218563219	tonB2	Cj1630	-	COG0810M	putative TonB transport protein
+1557525..1558394	-	289	218563220	-	Cj1631c	-	-	hypothetical protein
+1558398..1558559	-	53	218563221	-	Cj1632c	-	-	putative periplasmic protein
+1558654..1559637	+	327	218563222	-	Cj1633	-	COG0482J	putative ATP-binding protein
+1559723..1560811	-	362	218563223	aroC	Cj1634c	-	COG0082E	chorismate synthase
+1560811..1561485	-	224	218563224	rnc	Cj1635c	-	COG0571K	ribonuclease III
+1561472..1561912	-	146	218563225	rnhA	Cj1636c	-	COG0328L	ribonuclease H
+1561899..1562885	-	328	218563226	-	Cj1637c	-	COG2956G	putative periplasmic protein
+1562955..1564772	+	605	218563227	dnaG	Cj1638	-	COG0358L	DNA primase
+1564854..1565126	+	90	218563228	-	Cj1639	-	COG0694O	NifU protein
+1565113..1565664	+	183	218563229	-	Cj1640	-	-	hypothetical protein
+1565648..1566931	+	427	218563230	murE	Cj1641	-	COG0769M	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase
+1566935..1567246	+	103	218563231	-	Cj1642	-	COG0718S	hypothetical protein
+1567243..1568337	+	364	218563232	-	Cj1643	-	COG0265O	putative periplasmic protein
+1568334..1569179	+	281	218563233	ispA	Cj1644	-	COG0142H	geranyltranstransferase
+1569190..1571088	+	632	218563234	tkt	Cj1645	-	COG0021G	transketolase
+1571090..1572199	+	369	218563235	iamB	Cj1646	-	COG0767Q	putative ABC transporter permease
+1572200..1572922	+	240	218563236	iamA	Cj1647	-	COG1127Q	putative ABC transporter ATP-binding protein
+1572925..1573815	+	296	218563237	-	Cj1648	-	COG1463Q	putative ABC transporter periplasmic substrate-binding protein
+1573815..1574414	+	199	218563238	-	Cj1649	-	COG3218R	putative lipoprotein
+1574470..1574970	+	166	218563239	-	Cj1650	-	-	hypothetical protein
+1575339..1576097	-	252	218563240	map	Cj1651c	-	COG0024J	methionine aminopeptidase
+1576099..1576851	-	250	218563241	murI	Cj1652c	-	COG0796M	glutamate racemase
+1576853..1577311	-	152	218563242	-	Cj1653c	-	COG0791M	putative lipoprotein
+1577320..1578489	-	389	218563243	nhaA	Cj1654c	-	COG3004P	pH-dependent sodium/proton antiporter
+1578486..1579634	-	382	218563244	nhaA1	Cj1655c	-	COG3004P	Na(+)/H(+) antiporter
+1579777..1579959	-	60	218563245	-	Cj1656c	-	-	hypothetical protein
+1580836..1582926	+	696	218563246	-	Cj1658	-	COG0672P	putative iron permease
+1582923..1583462	+	179	218563247	p19	Cj1659	-	COG3470P	periplasmic protein p19
+1583545..1584948	+	467	218563248	-	Cj1660	-	COG4393S	putative integral membrane protein
+1584935..1586227	+	430	218563249	-	Cj1661	-	COG4591M	putative ABC transporter permease
+1586217..1587335	+	372	218563250	-	Cj1662	-	COG4591M	putative integral membrane protein
+1587332..1587985	+	217	218563251	-	Cj1663	-	COG1136V	putative ABC transporter ATP-binding protein
+1587982..1588470	+	162	218563252	-	Cj1664	-	COG0526OC	putative periplasmic thiredoxin
+1588431..1588934	+	167	218563253	-	Cj1665	-	-	putative lipoprotein thiredoxin
+1588944..1589381	-	145	218563254	-	Cj1666c	-	COG3019R	putative periplasmic protein
+1589462..1589614	-	50	218563255	-	Cj1667c	-	-	RepA protein
+1589680..1590096	-	138	218563256	-	Cj1668c	-	-	putative periplasmic protein
+1590752..1591600	-	282	218563257	-	Cj1669c	-	COG1793L	DNA ligase
+1591600..1592262	-	220	218563258	cgpA	Cj1670c	-	-	putative periplasmic protein
+1592252..1592455	-	67	218563259	-	Cj1671c	-	-	hypothetical protein
+1592521..1593765	-	414	218563260	eno	Cj1672c	-	COG0148G	phosphopyruvate hydratase
+1593765..1594796	-	343	218563261	recA	Cj1673c	-	COG0468L	recombinase A
+1594902..1595762	+	286	218563262	-	Cj1674	-	COG2107R	hypothetical protein
+1595774..1596043	+	89	218563263	fliQ	Cj1675	-	COG1987NU	flagellar biosynthesis protein FliQ
+1596040..1596816	+	258	218563264	murB	Cj1676	-	COG0812M	UDP-N-acetylenolpyruvoylglucosamine reductase
+1597008..1600372	+	1120	218563265	-	Cj1677	-	-	putative lipoprotein
+1600574..1602328	+	584	218563266	-	Cj1679	-	-	hypothetical protein
+1602332..1603099	-	255	218563267	-	Cj1680c	-	-	putative periplasmic protein
+1603139..1603903	-	254	218563268	cysQ	Cj1681c	-	COG1218P	CysQ protein
+1603983..1605251	-	422	218563269	gltA	Cj1682c	-	COG0372C	citrate synthase
+1605366..1606541	-	391	218563270	-	Cj1684c	-	COG0475P	putative transmembrane transport protein
+1606522..1607358	-	278	218563271	bioB	Cj1685c	-	COG0502H	biotin synthase
+1607360..1609462	-	700	218563272	topA	Cj1686c	-	COG0550L	DNA topoisomerase I
+1609657..1610928	+	423	218563273	-	Cj1687	-	COG2814G	putative efflux protein
+1610956..1612221	-	421	218563274	secY	Cj1688c	-	COG0201U	preprotein translocase subunit SecY
+1612221..1612613	-	130	218563275	rplO	Cj1689c	-	COG0200J	50S ribosomal protein L15
+1612618..1613061	-	147	218563276	rpsE	Cj1690c	-	COG0098J	30S ribosomal protein S5
+1613073..1613429	-	118	218563277	rplR	Cj1691c	-	COG0256J	50S ribosomal protein L18
+1613439..1613975	-	178	218563278	rplF	Cj1692c	-	COG0097J	50S ribosomal protein L6
+1614054..1614449	-	131	218563279	rpsH	Cj1693c	-	COG0096J	30S ribosomal protein S8
+1614459..1614644	-	61	218563280	rpsN	Cj1694c	-	COG0199J	30S ribosomal protein S14
+1614646..1615191	-	181	218563281	rplE	Cj1695c	-	COG0094J	50S ribosomal protein L5
+1615195..1615428	-	77	218563282	rplX	Cj1696c	-	COG0198J	50S ribosomal protein L24
+1615428..1615796	-	122	218563283	rplN	Cj1697c	-	COG0093J	50S ribosomal protein L14
+1615796..1616047	-	83	218563284	rpsQ	Cj1698c	-	COG0186J	30S ribosomal protein S17
+1616057..1616242	-	61	218563285	rpmC	Cj1699c	-	COG0255J	50S ribosomal protein L29
+1616229..1616654	-	141	218563286	rplP	Cj1700c	-	COG0197J	50S ribosomal protein L16
+1616657..1617358	-	233	218563287	rpsC	Cj1701c	-	COG0092J	30S ribosomal protein S3
+1617358..1617783	-	141	218563288	rplV	Cj1702c	-	COG0091J	50S ribosomal protein L22
+1617794..1618075	-	93	218563289	rpsS	Cj1703c	-	COG0185J	30S ribosomal protein S19
+1618077..1618907	-	276	218563290	rplB	Cj1704c	-	COG0090J	50S ribosomal protein L2
+1618909..1619190	-	93	218563291	rplW	Cj1705c	-	COG0089J	50S ribosomal protein L23
+1619193..1619807	-	204	218563292	rplD	Cj1706c	-	COG0088J	50S ribosomal protein L4
+1619804..1620379	-	191	218563293	rplC	Cj1707c	-	COG0087J	50S ribosomal protein L3
+1620389..1620700	-	103	218563294	rpsJ	Cj1708c	-	COG0051J	30S ribosomal protein S10
+1620899..1621660	-	253	218563295	-	Cj1709c	-	COG1187J	putative ribosomal pseudouridine synthase
+1621696..1623690	-	664	218563296	-	Cj1710c	-	COG0595R	putative metallo-beta-lactamase family protein
+1623659..1624459	-	266	218563297	ksgA	Cj1711c	-	COG0030J	dimethyladenosine transferase
+1624541..1625077	+	178	218563298	-	Cj1712	-	COG0775F	hypothetical protein
+1625100..1626170	+	356	218563299	-	Cj1713	-	COG0820R	ribosomal RNA large subunit methyltransferase N
+1626167..1626265	+	32	218563300	-	Cj1714	-	-	hypothetical protein
+1626807..1627337	+	176	218563301	-	Cj1715	-	COG0456R	putative acetyltransferase
+1627317..1627919	-	200	218563302	leuD	Cj1716c	-	COG0066E	isopropylmalate isomerase small subunit
+1627921..1629333	-	470	218563303	leuC	Cj1717c	-	COG0065E	isopropylmalate isomerase large subunit
+1629320..1630396	-	358	218563304	leuB	Cj1718c	-	COG0473CE	3-isopropylmalate dehydrogenase
+1630393..1631928	-	511	218563305	leuA	Cj1719c	-	COG0119E	2-isopropylmalate synthase
+1632248..1632877	+	209	218563306	-	Cj1720	-	-	hypothetical protein
+1632901..1633545	-	214	218563307	-	Cj1721c	-	-	putative outer membrane protein
+1633791..1633892	-	33	218563308	-	Cj1722c	-	-	hypothetical protein
+1633895..1634119	-	74	218563309	-	Cj1723c	-	-	putative periplasmic protein
+1634296..1634679	-	127	218563310	-	Cj1724c	-	COG0780R	7-cyano-7-deazaguanine reductase
+1634839..1635438	+	199	218563311	-	Cj1725	-	COG0492O	putative periplasmic protein
+1635443..1636324	-	293	218563312	metA	Cj1726c	-	COG1897E	homoserine O-succinyltransferase
+1636407..1637678	-	423	218563313	metB	Cj1727c	-	COG2873E	putative O-acetylhomoserine (thiol)-lyase
+1637923..1638078	-	51	218563314	-	Cj1728c	-	-	hypothetical protein
+1638104..1640701	-	865	218563315	flgE	Cj1729c	-	COG1749N	flagellar hook protein FlgE
+1640904..1641386	-	160	218563316	ruvC	Cj1731c	-	COG0817L	Holliday junction resolvase
